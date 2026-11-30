@@ -14,7 +14,7 @@ Paso 1 de 4: catastro nacional del SII
   Leyendo BRORGA2441AL_NAC_2026_2 (93 MB)...
     11,718,011 líneas de construcción cargadas...    12,218,011 líneas de construcción cargadas...    12,695,895 líneas de construcción cargadas...
   Sumando superficie construida y buscando el año más antiguo por propiedad...
-  Base lista: 9,655,566 predios, 12,695,895 líneas de construcción, en 100 segundos.
+  Base lista: 9,655,566 predios, 12,695,895 líneas de construcción, en 133 segundos.
 
 Paso 2 de 4: barrido en vivo de las fuentes
 
@@ -29,8 +29,8 @@ Paso 2 de 4: barrido en vivo de las fuentes
 
   [AVISOS] leyendo resúmenes .docx...
   [AVISOS] OK: 1035 avisos
-  [IA-AVISOS] resumen real de esta corrida: rescatados con ROL (llamada nueva): 18 | consultados, sin ROL de verdad (llamada nueva): 76 | fallidos (error técnico, se reintenta la próxima vez): 0 | ya en caché con ROL (de otra corrida): 76 | ya en caché sin ROL (de otra corrida): 593 | sin cliente disponible: 0
-  [AVISOS] archivo(s) NUEVO(s) esta semana (no en una corrida anterior): INFORME_23-11-2026_AL_24-11-2026.docx
+  [IA-AVISOS] resumen real de esta corrida: rescatados con ROL (llamada nueva): 0 | consultados, sin ROL de verdad (llamada nueva): 0 | fallidos (error técnico, se reintenta la próxima vez): 0 | ya en caché con ROL (de otra corrida): 94 | ya en caché sin ROL (de otra corrida): 669 | sin cliente disponible: 0
+  [AVISOS] ningún archivo nuevo esta semana (ya se usaron todos en una corrida anterior) - no se fuerza el top 3 de avisos.
 
   [PRECIO_MERCADO] actualizando base propia de precios de mercado...
   [PRECIO_MERCADO: ChilePropiedades] barriendo...
@@ -113,8 +113,8 @@ Paso 2 de 4: barrido en vivo de las fuentes
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 28
     [DIAG]   -> de esos, con comuna reconocida: 28 (= 28 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/santiago/0
-    [DIAG]   HTML recibido: 144,944 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 196
+    [DIAG]   HTML recibido: 146,619 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 197
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
@@ -155,8 +155,8 @@ Paso 2 de 4: barrido en vivo de las fuentes
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 32
     [DIAG]   -> de esos, con comuna reconocida: 32 (= 32 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/maipu/0
-    [DIAG]   HTML recibido: 162,096 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 191
+    [DIAG]   HTML recibido: 162,291 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 192
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
@@ -215,13 +215,13 @@ Paso 2 de 4: barrido en vivo de las fuentes
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 33
     [DIAG]   -> de esos, con comuna reconocida: 33 (= 33 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/vina-del-mar/0
-    [DIAG]   HTML recibido: 158,698 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 161,471 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 193
-    [DIAG]   -> con precio Y m2 detectados: 32
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 32
-    [DIAG]   -> de esos, con comuna reconocida: 32 (= 32 avisos aprovechables)
+    [DIAG]   -> con precio Y m2 detectados: 40
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
+    [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/vina-del-mar/0
-    [DIAG]   HTML recibido: 150,598 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 155,014 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 193
     [DIAG]   -> con precio Y m2 detectados: 36
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
@@ -322,18 +322,18 @@ Paso 2 de 4: barrido en vivo de las fuentes
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
-  [PRECIO_MERCADO: ChilePropiedades] OK: 148 nuevas, 1656 ya vistas, 0 descartadas
+  [PRECIO_MERCADO: ChilePropiedades] OK: 6 nuevas, 1806 ya vistas, 0 descartadas
   [PRECIO_MERCADO: TopPropiedades] barriendo...
     [DIAG] https://www.toppropiedades.cl/propiedades/venta
-    [DIAG]   HTML recibido: 283,652 caracteres | bloques article/li/div en la página: 400
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 74
+    [DIAG]   HTML recibido: 283,734 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 71
     [DIAG]   -> con precio Y m2 detectados: 2
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 2
     [DIAG]   -> de esos, con comuna reconocida: 2 (= 2 avisos aprovechables)
   [PRECIO_MERCADO: TopPropiedades] OK: 0 nuevas, 2 ya vistas, 0 descartadas
   [PRECIO_MERCADO: Procasa] barriendo...
     [DIAG] https://www.procasa.cl/Todos_los_tipos/Venta/Todas_las_comunas
-    [DIAG]   HTML recibido: 98,778 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 98,736 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 121
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
@@ -359,8 +359,8 @@ Call log:
   [PRECIO_MERCADO: Doomos] OK: 0 nuevas, 0 ya vistas, 0 descartadas
   [PRECIO_MERCADO: Inmoclick] barriendo...
     [DIAG] https://www.inmoclick.cl/casas-en-venta
-    [DIAG]   HTML recibido: 312,597 caracteres | bloques article/li/div en la página: 253
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 47
+    [DIAG]   HTML recibido: 324,275 caracteres | bloques article/li/div en la página: 254
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 45
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
     [DIAG]   -> de esos, con comuna reconocida: 0 (= 0 avisos aprovechables)
@@ -369,19 +369,19 @@ Call log:
     [DIAG]     #2: '3 dormitorios Casas en venta con 3 dormitorios'
     [DIAG]     #3: '3 dorm. con cochera Casas en venta con 3 dormitorios con cochera'
     [DIAG] https://www.inmoclick.cl/departamentos-en-venta
-    [DIAG]   HTML recibido: 310,823 caracteres | bloques article/li/div en la página: 253
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 56
-    [DIAG]   -> con precio Y m2 detectados: 0
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
+    [DIAG]   HTML recibido: 324,875 caracteres | bloques article/li/div en la página: 257
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 57
+    [DIAG]   -> con precio Y m2 detectados: 3
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 3
     [DIAG]   -> de esos, con comuna reconocida: 0 (= 0 avisos aprovechables)
-    [DIAG]   EJEMPLOS de texto que NO se reconoció como precio+m2 (para ajustar la búsqueda):
-    [DIAG]     #1: 'Departamentos en venta BÃºsquedas relacionadas 1 dormitorio Departamentos en venta con 1 dormitorio A estrenar Departamentos en venta a estrenar 2 ambientes Departamentos en venta con 2 ambientes Capi'
-    [DIAG]     #2: '1 dormitorio Departamentos en venta con 1 dormitorio'
-    [DIAG]     #3: 'A estrenar Departamentos en venta a estrenar'
+    [DIAG]   EJEMPLOS de texto con tipo reconocido pero SIN comuna detectada:
+    [DIAG]     #1: 'APTO CRÃ\x89DITO Departamento en venta Escobar, G.B.A. Zona Norte CÃ©sar DÃ\xadaz 343, 2Âº Piso DEPARTAMENTO CENTRICO!!!\n\nDos ambientes.\nLiving comedor luminoso con A/C frio-calor.\nCocina amoblada con artef'
+    [DIAG]     #2: 'Departamento en venta Escobar, G.B.A. Zona Norte CÃ©sar DÃ\xadaz 343, 2Âº Piso DEPARTAMENTO CENTRICO!!!\n\nDos ambientes.\nLiving comedor luminoso con A/C frio-calor.\nCocina amoblada con artefacto de cocina'
+    [DIAG]     #3: 'Departamento en venta Escobar, G.B.A. Zona Norte CÃ©sar DÃ\xadaz 343, 2Âº Piso DEPARTAMENTO CENTRICO!!!\n\nDos ambientes.\nLiving comedor luminoso con A/C frio-calor.\nCocina amoblada con artefacto de cocina'
   [PRECIO_MERCADO: Inmoclick] OK: 0 nuevas, 0 ya vistas, 0 descartadas
   [PRECIO_MERCADO: ProUrbano] barriendo...
     [DIAG] https://www.prourbano.cl/s/casa/venta?id_property_type=1&business_type%5B0%5D=for_sale
-    [DIAG]   HTML recibido: 595,047 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 595,024 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 120
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
@@ -391,7 +391,7 @@ Call log:
     [DIAG]     #2: 'escribenos@prourbanogroup.com +56942004000 Select Language \u200b ▼'
     [DIAG]     #3: 'escribenos@prourbanogroup.com +56942004000 Select Language \u200b ▼'
     [DIAG] https://www.prourbano.cl/s/departamento/venta?id_property_type=2&business_type%5B0%5D=for_sale
-    [DIAG]   HTML recibido: 595,484 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 595,461 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 120
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
@@ -528,45 +528,45 @@ Call log:
     [DIAG]   -> con precio Y m2 detectados: 14
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 10
     [DIAG]   -> de esos, con comuna reconocida: 10 (= 10 avisos aprovechables)
-  [PRECIO_MERCADO: EngelVolkers] OK: 9 nuevas, 9 ya vistas, 0 descartadas
+  [PRECIO_MERCADO: EngelVolkers] OK: 0 nuevas, 18 ya vistas, 0 descartadas
   [PRECIO_MERCADO: PropertyPartners] barriendo...
     [DIAG] https://ppartnersgroup.com/es-cl/search/venta/departamento/region-metropolitana-de-santiago
-    [DIAG]   HTML recibido: 406,916 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 406,708 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 216
     [DIAG]   -> con precio Y m2 detectados: 144
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 108
     [DIAG]   -> de esos, con comuna reconocida: 108 (= 108 avisos aprovechables)
     [DIAG] https://ppartnersgroup.com/es-cl/search/venta/casa/region-metropolitana-de-santiago
-    [DIAG]   HTML recibido: 410,697 caracteres | bloques article/li/div en la página: 400
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 218
+    [DIAG]   HTML recibido: 410,979 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 217
     [DIAG]   -> con precio Y m2 detectados: 144
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 138
-    [DIAG]   -> de esos, con comuna reconocida: 138 (= 138 avisos aprovechables)
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 120
+    [DIAG]   -> de esos, con comuna reconocida: 120 (= 120 avisos aprovechables)
     [DIAG] https://ppartnersgroup.com/es-cl/search/venta/departamento/region-de-valparaiso
-    [DIAG]   HTML recibido: 416,074 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 415,975 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 214
     [DIAG]   -> con precio Y m2 detectados: 144
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 120
     [DIAG]   -> de esos, con comuna reconocida: 120 (= 120 avisos aprovechables)
     [DIAG] https://ppartnersgroup.com/es-cl/search/venta/casa/region-de-valparaiso
-    [DIAG]   HTML recibido: 407,713 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 407,731 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 208
     [DIAG]   -> con precio Y m2 detectados: 116
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 110
     [DIAG]   -> de esos, con comuna reconocida: 110 (= 110 avisos aprovechables)
     [DIAG] https://ppartnersgroup.com/es-cl/search/venta/departamento/region-del-bio-bio
-    [DIAG]   HTML recibido: 407,044 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 406,978 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 213
     [DIAG]   -> con precio Y m2 detectados: 142
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 142
     [DIAG]   -> de esos, con comuna reconocida: 142 (= 142 avisos aprovechables)
     [DIAG] https://ppartnersgroup.com/es-cl/search/venta/casa/region-del-bio-bio
-    [DIAG]   HTML recibido: 411,584 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 411,562 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 221
     [DIAG]   -> con precio Y m2 detectados: 144
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 138
     [DIAG]   -> de esos, con comuna reconocida: 138 (= 138 avisos aprovechables)
-  [PRECIO_MERCADO: PropertyPartners] OK: 0 nuevas, 756 ya vistas, 0 descartadas
+  [PRECIO_MERCADO: PropertyPartners] OK: 0 nuevas, 738 ya vistas, 0 descartadas
 
 Paso 3 de 4: ROL, avalúo SII, mínimos, oportunidad y selección
   Avisos: 1035 leídos | con ROL: 740 (informado: 343, deducido por dirección: 397)
@@ -711,173 +711,89 @@ Paso 3 de 4: ROL, avalúo SII, mínimos, oportunidad y selección
     'us/j/93129898381 inmueble consistente en la Hijuela número uno del plano de subdivisión que se encuentra protocolizado bajo el número diez al final del protocolo correspondiente al cuarto bimestre, con una superficie apr'
     'A/RICHASSE” Rol C-1459-2024, se rematará en forma presencial en las dependencias del tribunal, el día 09 de diciembre de 2026, a las 09:00 horas, el inmueble consistente en la Lote número Cinco, del Loteo San Damián, de '
     'NOVIEMBRE DE 2026 A LAS 12:30 HORAS, EL INMUEBLE UBICADO EN COMUNIDAD AGRÍCOLA AGUA FRÍA ALTA, COMUNA DE CANELA, PROVINCIA DE CHOAPA, REGIÓN DE COQUIMBO. DESLINDES: NORTE, TERRENOS DE LA COMUNIDAD AGRÍCOLA AGUA FRÍA ALTA'
-  [IA-DIRECCION] resumen real de esta corrida: rescatadas con dirección (llamada nueva): 0 | consultadas, sin dirección de verdad (llamada nueva): 11 | fallidas (error técnico, se reintenta la próxima vez): 0 | ya en caché con dirección: 11 | ya en caché sin dirección: 77 | sin cliente disponible: 0
+  [IA-DIRECCION] resumen real de esta corrida: rescatadas con dirección (llamada nueva): 0 | consultadas, sin dirección de verdad (llamada nueva): 0 | fallidas (error técnico, se reintenta la próxima vez): 0 | ya en caché con dirección: 11 | ya en caché sin dirección: 88 | sin cliente disponible: 0
   [MACAL] fichas con más de un rol de avalúo: 0 verificadas por dirección, 2 sin poder confirmar cuál corresponde (quedan marcadas para revisar a mano).
   ROL deducido por dirección: 0 únicos | 0 ambiguos (no se asignan) | 0 sin coincidencia/lectura
   Filas recibidas: 1,656 | propiedades únicas (misma propiedad y fecha): 1,651
-  [HISTORICO] 1,088 propiedades ya vistas antes sin cambios se excluyen de este informe (quedan 563 nuevas o con cambios).
+  [HISTORICO] 1,457 propiedades ya vistas antes sin cambios se excluyen de este informe (quedan 194 nuevas o con cambios).
 /home/runner/work/remates-chile-dashboard/remates-chile-dashboard/remates_v2.py:4512: Pandas4Warning: 'ndarray' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
   valor_mercado_final = df["valor_mercado_pesos"].fillna(df["valor_mercado_estimado_m2_pesos"])
-    Cruce SII - OK: 516
-    Cruce SII - SIN ROL (no informado ni deducible): 43
-    Cruce SII - ROL NO ENCONTRADO EN CATASTRO: 3
-    Cruce SII - COMUNA NO RECONOCIDA: 1
+    Cruce SII - OK: 191
+    Cruce SII - SIN ROL (no informado ni deducible): 3
 
   [PODER_JUDICIAL] consultando el estado de la causa de cada propiedad del TOP...
-  [PODER_JUDICIAL] 48 causas del TOP con link + instrucción para buscar a mano (ya no se intenta entrar de forma automática - el sitio bloquea las consultas que vienen desde la nube).
+  [PODER_JUDICIAL] 15 causas del TOP con link + instrucción para buscar a mano (ya no se intenta entrar de forma automática - el sitio bloquea las consultas que vienen desde la nube).
 
 Paso 4 de 4: guardando archivos
-  [PDF-MAPA] sin mapa para 'PJE DOMINGO CHACANA 4385' (COPIAPO): Nominatim no encontró resultados (consulta usada: 'PJE DOMINGO CHACANA 4385, COPIAPO, Chile')
-  [PDF-MAPA] sin mapa para 'LT H 52 A PARQUE RES. GOLF' (REQUINOA): Nominatim no encontró resultados (consulta usada: 'LT H 52, REQUINOA, Chile')
-  [PDF-MAPA] sin mapa para 'UNION EUROPEA MZ B ST 61' (ALTO HOSPICIO): Nominatim no encontró resultados (consulta usada: 'UNION EUROPEA MZ B ST 61, ALTO HOSPICIO, Chile')
-  [PDF-MAPA] sin mapa para 'PJ LS VERTIENTES SUR 1401' (LAMPA): Nominatim no encontró resultados (consulta usada: 'PJ LS VERTIENTES SUR 1401, LAMPA, Chile')
-  [PDF-MAPA] sin mapa para 'PJE P HECTOR PEREZ 2121' (CASTRO): Nominatim no encontró resultados (consulta usada: 'PJE P HECTOR PEREZ 2121, CASTRO, Chile')
-  [PDF-MAPA] sin mapa para 'CALLE HUENTEMO 3176' (RANCAGUA): Nominatim no encontró resultados (consulta usada: 'CALLE HUENTEMO 3176, RANCAGUA, Chile')
-  [PDF-MAPA] sin mapa para 'HAC LO OROZCO LT 25 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HAC LO OROZCO LT 25, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'PJE LAGO CUCAO 337 LT 872' (SAN PEDRO DE LA PAZ): Nominatim no encontró resultados (consulta usada: 'PJE LAGO CUCAO 337, SAN PEDRO DE LA PAZ, Chile')
-  [PDF-MAPA] sin mapa para 'A LO GALLARDO ED 2 1610 DP 215' (SAN ANTONIO): Nominatim no encontró resultados (consulta usada: 'A LO GALLARDO ED 2 1610, SAN ANTONIO, Chile')
-  [PDF-MAPA] sin mapa para 'HDA MAITENES PC 144 A' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HDA MAITENES PC 144, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HDA. CASABLANCA B- 1 LT 9' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HDA. CASABLANCA B- 1, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'MELOSILLAS PC 81 LT 17' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MELOSILLAS PC 81, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'CALLE NUEVA S/N LT 15' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'CALLE NUEVA S/N LT 15, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'CALLE OCHO 99' (LOS ANDES): Nominatim no encontró resultados (consulta usada: 'CALLE OCHO 99, LOS ANDES, Chile')
-  [PDF-MAPA] sin mapa para 'JOSE IGNACIO ZENTENOS/N INT' (PUNTA ARENAS): Nominatim no encontró resultados (consulta usada: 'JOSE IGNACIO ZENTENOS/N INT, PUNTA ARENAS, Chile')
+  [PDF-MAPA] sin mapa para 'PJ.SAN RIGOBERTO 252' (MAIPU): Nominatim no encontró resultados (consulta usada: 'PJ.SAN RIGOBERTO 252, MAIPU, Chile')
+  [PDF-MAPA] sin mapa para 'FLEMING 7665 TOR 3 DP 36' (LAS CONDES): Nominatim no encontró resultados (consulta usada: 'FLEMING 7665 TOR 3, LAS CONDES, Chile')
+  [PDF-MAPA] sin mapa para 'PJE ARTURO GORDON V 0766 DP 27' (PUENTE ALTO): Nominatim no encontró resultados (consulta usada: 'PJE ARTURO GORDON V 0766, PUENTE ALTO, Chile')
+  [PDF-MAPA] sin mapa para 'QUILE' (SAN PABLO): Nominatim no encontró resultados (consulta usada: 'QUILE, SAN PABLO, Chile')
+  [PDF-MAPA] sin mapa para 'EL PARRON MZ F LT 24' (COLINA): Nominatim no encontró resultados (consulta usada: 'EL PARRON MZ F LT 24, COLINA, Chile')
+  [PDF-MAPA] sin mapa para 'PJ APOLO XII 1351 DP 13' (MAIPU): Nominatim no encontró resultados (consulta usada: 'PJ APOLO XII 1351, MAIPU, Chile')
+  [PDF-MAPA] sin mapa para 'PJE 18 NORTE A 869' (TALCA): Nominatim no encontró resultados (consulta usada: 'PJE 18 NORTE, TALCA, Chile')
+  [PDF-MAPA] sin mapa para 'PJE LOS RAULIES 858' (PUCON): Nominatim no encontró resultados (consulta usada: 'PJE LOS RAULIES 858, PUCON, Chile')
+  [PDF-MAPA] sin mapa para 'JUAN JULIAN ACOSTA 960' (ANTOFAGASTA): Nominatim no encontró resultados (consulta usada: 'JUAN JULIAN ACOSTA 960, ANTOFAGASTA, Chile')
+  [PDF-MAPA] sin mapa para 'NUEVO TREINTAYCINCO 1562' (COQUIMBO): Nominatim no encontró resultados (consulta usada: 'NUEVO TREINTAYCINCO 1562, COQUIMBO, Chile')
+  [PDF-MAPA] sin mapa para 'CAMPUS DEL MAR LT 137 4' (QUINTERO): Nominatim no encontró resultados (consulta usada: 'CAMPUS DEL MAR LT 137 4, QUINTERO, Chile')
+  [PDF-MAPA] sin mapa para 'ESTACION SAUZAL BL-C 01621 DP 303' (RANCAGUA): Nominatim no encontró resultados (consulta usada: 'ESTACION SAUZAL BL-C 01621, RANCAGUA, Chile')
+  [PDF-MAPA] sin mapa para 'PJ 5 SUR 245' (COLINA): Nominatim no encontró resultados (consulta usada: 'PJ 5 SUR 245, COLINA, Chile')
+  [PDF-MAPA] sin mapa para 'PJE ISLA QUEULIN 2167' (SAN BERNARDO): Nominatim no encontró resultados (consulta usada: 'PJE ISLA QUEULIN 2167, SAN BERNARDO, Chile')
+  [PDF-MAPA] sin mapa para 'PJ EL ESTERO 01381 BL 36 DP 307' (RANCAGUA): Nominatim no encontró resultados (consulta usada: 'PJ EL ESTERO 01381, RANCAGUA, Chile')
+  [PDF-MAPA] sin mapa para 'PJ LOS PONCHOS 245' (COLINA): Nominatim no encontró resultados (consulta usada: 'PJ LOS PONCHOS 245, COLINA, Chile')
+  [PDF-MAPA] sin mapa para 'PJ CHADI 2455 B DP 21' (PUENTE ALTO): Nominatim no encontró resultados (consulta usada: 'PJ CHADI 2455, PUENTE ALTO, Chile')
+  [PDF-MAPA] sin mapa para 'PJE RINIHUE 8763' (CERRO NAVIA): Nominatim no encontró resultados (consulta usada: 'PJE RINIHUE 8763, CERRO NAVIA, Chile')
+  [PDF-MAPA] sin mapa para 'PTO OSCURO LT B' (PUERTO VARAS): Nominatim no encontró resultados (consulta usada: 'PTO OSCURO LT B, PUERTO VARAS, Chile')
+  [PDF-MAPA] sin mapa para 'PJE. 12 NORTE 3146' (TALCA): Nominatim no encontró resultados (consulta usada: 'PJE. 12 NORTE 3146, TALCA, Chile')
+  [PDF-MAPA] sin mapa para 'PRESIDENTE A. PINTO 1270 DP 911' (INDEPENDENCIA): Nominatim no encontró resultados (consulta usada: 'PRESIDENTE A. PINTO 1270, INDEPENDENCIA, Chile')
+  [PDF-MAPA] sin mapa para 'LAS PALOMAS 158' (PANGUIPULLI): Nominatim no encontró resultados (consulta usada: 'LAS PALOMAS 158, PANGUIPULLI, Chile')
+  [PDF-MAPA] sin mapa para 'PJE LA ESPERANZA 9644' (ANTOFAGASTA): Nominatim no encontró resultados (consulta usada: 'PJE LA ESPERANZA 9644, ANTOFAGASTA, Chile')
+  [PDF-MAPA] sin mapa para 'AV J J PRIETO VIAL 9718 B- 405' (EL BOSQUE): Nominatim no encontró resultados (consulta usada: 'AV J J PRIETO VIAL 9718, EL BOSQUE, Chile')
+  [PDF-MAPA] sin mapa para 'PSJE CERRO HURON 1860' (PUERTO MONTT): Nominatim no encontró resultados (consulta usada: 'PSJE CERRO HURON 1860, PUERTO MONTT, Chile')
+  [PDF-MAPA] sin mapa para 'PASAJE COLORADO 5558' (SAN MIGUEL): Nominatim no encontró resultados (consulta usada: 'PASAJE COLORADO 5558, SAN MIGUEL, Chile')
+  [PDF-MAPA] sin mapa para 'J DE MATURANA 1428' (SAN FERNANDO): Nominatim no encontró resultados (consulta usada: 'J DE MATURANA 1428, SAN FERNANDO, Chile')
+  [PDF-MAPA] sin mapa para 'PC 87 RTO LT 1 HJ 2' (CURICO): Nominatim no encontró resultados (consulta usada: 'PC 87 RTO, CURICO, Chile')
+  [PDF-MAPA] sin mapa para 'CALLE DOS 452 BL B DP 304' (COLINA): Nominatim no encontró resultados (consulta usada: 'CALLE DOS 452, COLINA, Chile')
+  [PDF-MAPA] sin mapa para 'PJ QUITO 1115' (LOS VILOS): Nominatim no encontró resultados (consulta usada: 'PJ QUITO 1115, LOS VILOS, Chile')
+  [PDF-MAPA] sin mapa para 'M RODRIGUEZ 47' (TALAGANTE): Nominatim no encontró resultados (consulta usada: 'M RODRIGUEZ 47, TALAGANTE, Chile')
   [PDF-MAPA] sin mapa para 'CARRETERA 68 KM 70 S/N PC 3 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'CARRETERA 68, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'AV E FREI M 662 ST 012 A' (PUNTA ARENAS): Nominatim no encontró resultados (consulta usada: 'AV E FREI M 662, PUNTA ARENAS, Chile')
   [PDF-MAPA] sin mapa para 'TAPIHUE HJ 1 LOTE 2' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'TAPIHUE HJ 1, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HJ 2 -D- 1 LOTE LM LOTE 79' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HJ 2, CASABLANCA, Chile')
   [PDF-MAPA] sin mapa para 'FUNDO LLAMPAQUILLO LT QO-RES 2,3 Y 4' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FUNDO LLAMPAQUILLO LT QO-RES 2,3, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LLAIMPAQUILLO LT QO 172' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LLAIMPAQUILLO LT QO 172, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HACIENDA LO OROZCO LT 104' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HACIENDA LO OROZCO LT 104, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 12 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 12 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 40 7 C 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 40 7, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 13 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 13 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 35 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 35 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 27 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 27 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 09 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 09 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 28 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 28 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO EL REFUGIO LT A- 65' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO EL REFUGIO LT A- 65, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 10 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 10 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO LA ROTUNDA LT 3 25' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO LA ROTUNDA LT 3 25, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 29 MACROLOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 29 MACROLOTE 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'AV JORGE MONTT LT 2' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'AV JORGE MONTT LT 2, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 5 MC 25 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 5 MC 25 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'PASO LAS ROJAS' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'PASO LAS ROJAS, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 3 MC 25 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 3 MC 25 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 4 MACROLOTE 21' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 4 MACROLOTE 21, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 11 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 11 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'MACROLOTES 101 A 105 Y 107' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MACROLOTES 101, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 31 MACROLOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 31 MACROLOTE 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'PASO TAPIHUE RESTO HJ 1 LT A- 1 -C' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'PASO TAPIHUE RESTO HJ 1, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'KM 0 . 25 RUTA F 850 LOTE 6' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'KM 0 . 25 RUTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'CAMINO PRINCIPAL PC 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'CAMINO PRINCIPAL PC 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'KM 0 . 25 RUTA F 850 LOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'KM 0 . 25 RUTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HIJ B LT 16' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HIJ B LT 16, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'EL REFUGIO LT A- 4 - 36' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'EL REFUGIO LT A- 4 - 36, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO STA ROSA ST 2' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO STA ROSA ST 2, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 28 MACROLOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 28 MACROLOTE 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 30 MACROLOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 30 MACROLOTE 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 14 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 14 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 30 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 30 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 41 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 41 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 04 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 04 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'CH LA QUINTA LT 4' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'CH LA QUINTA LT 4, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO SAN MIGUEL PC A UNO' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO SAN MIGUEL PC A UNO, CASABLANCA, Chile')
   [PDF-MAPA] sin mapa para 'AV DE LAS LOMAS 55 LT 2 D' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'AV DE LAS LOMAS 55, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'STA AUGUSTA 49 UNID 5' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'STA AUGUSTA 49 UNID 5, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'STA AUGUSTA 46 UNID 2' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'STA AUGUSTA 46 UNID 2, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'STA AUGUSTA 45 UNID 1' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'STA AUGUSTA 45 UNID 1, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'CHACRA STA HELENA LT A- 1 -A- 4' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'CHACRA STA HELENA LT A- 1, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'HJ 2 -D- 1 LOTE LM LOTE 79' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HJ 2, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'SUB LOS HINOJO' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'SUB LOS HINOJO, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'FDO LA MINA HIJ 7 A- 7 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO LA MINA HIJ 7, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'LO OVALLE ABAJO S-N PC 2 A- 2' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LO OVALLE ABAJO S-N PC 2, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'HAC LO OROZCO LT 25 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HAC LO OROZCO LT 25, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'MACROLOTES 43 - 44 LT 43 -A' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MACROLOTES 43 - 44, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'RVA CARPINTERO SC C 22' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'RVA CARPINTERO SC C 22, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'EX FDO PASO TAPIHUE' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'EX FDO PASO TAPIHUE, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'FDO SANTA FILOMENA LT 313 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO SANTA FILOMENA LT 313, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'HACIENDA LO OROZCO LT 104' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HACIENDA LO OROZCO LT 104, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'FDO SANTA FILOMENA LT 3156 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO SANTA FILOMENA LT 3156, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'FDO SANTA FILOMENA 314 -B PC 314 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO SANTA FILOMENA 314, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'LLAIMPAQUILLO LT QO 172' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LLAIMPAQUILLO LT QO 172, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'HDA MAITENES LT 308 -B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HDA MAITENES LT 308, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'HDA MAITENES PC 144 A' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HDA MAITENES PC 144, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'LOMAS LOS COLIGUES PC 3' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LOMAS LOS COLIGUES PC 3, CASABLANCA, Chile')
   [PDF-MAPA] sin mapa para 'MACROLOTES 36 Y 38 QUINTAY' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MACROLOTES 36, CASABLANCA, Chile')
   [PDF-MAPA] sin mapa para 'MACROLOTES 43 - 44 LT 43 -C' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MACROLOTES 43 - 44, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'HIJ CASABLANCA PC 1' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HIJ CASABLANCA PC 1, CASABLANCA, Chile')
   [PDF-MAPA] sin mapa para 'MACROLOTES 43 - 44 LT 43 -B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MACROLOTES 43 - 44, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LOS COLIGUES RESTO LT 8 P' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LOS COLIGUES RESTO LT 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO EL PORVENIR HIJ B- 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO EL PORVENIR HIJ B- 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'RANCHO DEL CARMEN LT 29' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'RANCHO DEL CARMEN LT 29, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO AINOHA LT B LT C LT 2 Y LT 1' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO AINOHA LT B LT C LT 2, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO EL REFUGIO HJ 5 LT A- 18' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO EL REFUGIO HJ 5, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LOS VASQUEZ' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LOS VASQUEZ, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO OROZQUITO' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO OROZQUITO, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO LAS MELOSILLAS LT D' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO LAS MELOSILLAS LT D, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'PC SANTA LUISA LT 2 A' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'PC SANTA LUISA LT 2, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'OVALLE ABAJ PC 9 B 2 - 2 S-N LT 1 E' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'OVALLE ABAJ PC 9, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'PTA DEL GALLO SC A PC 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'PTA DEL GALLO SC A PC 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LOMAS DE TAPIHUE LT 65' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LOMAS DE TAPIHUE LT 65, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FUNDO LA BOCA TUNQUEN 72 A' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FUNDO LA BOCA TUNQUEN 72, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'PASO HONDO PITAMITA PC 15' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'PASO HONDO PITAMITA PC 15, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'EL PANGAL II LT 74' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'EL PANGAL II LT 74, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HACIENDA VINEDOS LTK 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HACIENDA VINEDOS LTK 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'AV PEDRO MAYORGA 356' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'AV PEDRO MAYORGA 356, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO LA VEGA LOTE 1 A 1' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO LA VEGA LOTE 1, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'AV PEDRO MAYORGA 348' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'AV PEDRO MAYORGA 348, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'RESTO HIJ A 1 LT A 6 - 1 G 2' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'RESTO HIJ A 1, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'PC 42 LA VINILLA NTE' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'PC 42 LA VINILLA NTE, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'PC 16 LA ESMERALDA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'PC 16 LA ESMERALDA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'AV PEDRO MAYORGA 718' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'AV PEDRO MAYORGA 718, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'AV A PRAT LT 6' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'AV A PRAT LT 6, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'PC LAS CASAS LT C 9' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'PC LAS CASAS LT C 9, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 13 PC 9 4 MUNDO NUEVO' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 13 PC 9 4 MUNDO NUEVO, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'RVA CARPINTERO SC C 22' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'RVA CARPINTERO SC C 22, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO SANTA FILOMENA LT 313 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO SANTA FILOMENA LT 313, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HDA MAITENES LT 308 -B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HDA MAITENES LT 308, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LOMAS LOS COLIGUES PC 3' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LOMAS LOS COLIGUES PC 3, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'PC 55 FDO MAZA DE ORO' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'PC 55 FDO MAZA DE ORO, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 38 MACROLOTE 24' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 38 MACROLOTE 24, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'MACROLOTES 43 - 44 LT 43 -A' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MACROLOTES 43 - 44, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO SANTA FILOMENA 314 -B PC 314 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO SANTA FILOMENA 314, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO SANTA FILOMENA LT 3156 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO SANTA FILOMENA LT 3156, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HDA LO OROZCO PC 152 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HDA LO OROZCO PC 152, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HDA LO OROZCO 149 B PC 149 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HDA LO OROZCO 149, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HACIENDA LO OROZCO LT 38 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HACIENDA LO OROZCO LT 38, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO SANTA FILOMENA LT 310 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO SANTA FILOMENA LT 310, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HACIENDA VINEDOS LT H 4' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HACIENDA VINEDOS LT H 4, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'EX FDO PASO TAPIHUE' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'EX FDO PASO TAPIHUE, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HJ MAQUEHUA LTA 1 -A 2 LT 26' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HJ MAQUEHUA LTA 1, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'VILLORRIO LA ROTUNDALT 3 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'VILLORRIO LA ROTUNDALT 3, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO LLAMPAICO LT 2 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO LLAMPAICO LT 2, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FUNDO LA BOCA TUNQUEN 24 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FUNDO LA BOCA TUNQUEN 24, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO LA MINA HIJ 7 A- 7 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO LA MINA HIJ 7, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO LA BOCA PC 21 C 21 C' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO LA BOCA PC 21, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LA VINILLA SITIO 14' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LA VINILLA SITIO 14, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'MUNDO NUEVO PC 9 ALT 3' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MUNDO NUEVO PC 9 ALT 3, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LO OVALLE ABAJO S-N PC 2 A- 2' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LO OVALLE ABAJO S-N PC 2, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ROSARIO SUR PC 22 C' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ROSARIO SUR PC 22, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'MUNDO NUEVO PC 9 APC 6 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MUNDO NUEVO PC 9 APC 6, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'EL REFUGIO LT 3 HIJ 1' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'EL REFUGIO LT 3 HIJ 1, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 4 HIJ 1 EL REFUGIO' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 4 HIJ 1 EL REFUGIO, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LLAIMPAIQUILLO LT QOPC 120' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LLAIMPAIQUILLO LT QOPC 120, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 33 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 33 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HJ 2 -D- 1 LOTE LM LOTE 17' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HJ 2, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 5 MACROLOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 5 MACROLOTE 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 24 MACROLOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 24 MACROLOTE 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HJ 2 -D- 1 LOTE LM LOTE 35' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HJ 2, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 4 MACROLOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 4 MACROLOTE 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'DPTO 106 EDIF 1 C MC 24' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'DPTO 106, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'STA MARIA DE OROZCO PC 6' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'STA MARIA DE OROZCO PC 6, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 4 MC 25 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 4 MC 25 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'DPTO 305 EDIF CURAUMA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'DPTO 305, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 3 MACROLOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 3 MACROLOTE 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LA LAGUNA 4 -PORVENIR LT 35' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LA LAGUNA 4 -PORVENIR, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 31 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 31 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 2 MACROLOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 2 MACROLOTE 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT 32 MC 11 12 STA AUGUSTA' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT 32 MC 11 12 STA AUGUSTA, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'DPTO 205 EDIF 1 C MC 24' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'DPTO 205, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 23 MACROLOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 23 MACROLOTE 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'DPTO 103 EDIF 1 B MC 24' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'DPTO 103, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 25 MACROLOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 25 MACROLOTE 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LT A- 4 - 34 EL BATRO' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LT A- 4 - 34 EL BATRO, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HJ 2 -D- 1 LOTE LM LOTE 18' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HJ 2, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'ST 13 MACROLOTE 8' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'ST 13 MACROLOTE 8, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'DIP MARIO DUENAS ST 44' (LINARES): Nominatim no encontró resultados (consulta usada: 'DIP MARIO DUENAS ST 44, LINARES, Chile')
-  [PDF-MAPA] sin mapa para 'AV PDTE IBANEZ 0321' (LINARES): Nominatim no encontró resultados (consulta usada: 'AV PDTE IBANEZ 0321, LINARES, Chile')
+  [PDF-MAPA] sin mapa para 'EL MIRADOR BCE 5' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'EL MIRADOR BCE 5, CASABLANCA, Chile')
 
-LISTO. En el consolidado final (máx. 50): 50 propiedades | elegibles fiscal: 317 | elegibles mercado: 1 de 563 analizadas
+LISTO. En el consolidado final (máx. 50): 50 propiedades | elegibles fiscal: 131 | elegibles mercado: 29 de 194 analizadas
   AVISO: OPORTUNIDAD VS. MERCADO - Provincia de Concepción: solo 0 de 2 cupos
-  AVISO: OPORTUNIDAD VS. MERCADO - Región Metropolitana: solo 0 de 2 cupos
   AVISO: OPORTUNIDAD VS. MERCADO - Región de Valparaíso: solo 0 de 2 cupos
-  AVISO: OPORTUNIDAD VS. MERCADO: solo 1 de 20 elegibles en total
-  AVISO: El Ranking de mercado solo llenó 1 de 20 cupos; los 19 que faltaron se le prestaron al Ranking de avalúo fiscal.
-  Fuente TGR: OK (463 registros, 20:06)
-  Fuente MACAL: OK (158 fichas leídas, 0 con error, 20:08)
+  AVISO: OPORTUNIDAD VS. AVALUO FISCAL - Provincia de Concepción: solo 0 de 2 cupos
+  Fuente TGR: OK (463 registros, 21:28)
+  Fuente MACAL: OK (158 fichas leídas, 0 con error, 21:30)
   Fuente AVISOS: OK (1035 avisos de 6 archivo(s): INFORME_02-11-2026_AL_03-11-2026.docx, INFORME_06-11-2026_AL_08-11-2026.docx, INFORME_09-11-2026_AL_10-11-2026.docx, INFORME_16-11-2026_AL_17-11-2026.docx, INFORME_23-11-2026_AL_24-11-2026.docx, RESUMEN_26-10-2026_AL_30-10-2026.docx)
-  Fuente PRECIO_MERCADO:ChilePropiedades: OK (148 nuevas, 1656 ya vistas, 0 descartadas)
+  Fuente PRECIO_MERCADO:ChilePropiedades: OK (6 nuevas, 1806 ya vistas, 0 descartadas)
   Fuente PRECIO_MERCADO:TopPropiedades: OK (0 nuevas, 2 ya vistas, 0 descartadas)
   Fuente PRECIO_MERCADO:Procasa: OK (0 nuevas, 0 ya vistas, 0 descartadas)
   Fuente PRECIO_MERCADO:Doomos: OK (0 nuevas, 0 ya vistas, 0 descartadas)
@@ -891,8 +807,8 @@ LISTO. En el consolidado final (máx. 50): 50 propiedades | elegibles fiscal: 31
   Fuente PRECIO_MERCADO:GrupoPremium: OK (0 nuevas, 0 ya vistas, 0 descartadas)
   Fuente PRECIO_MERCADO:COPROCH: OK (0 nuevas, 0 ya vistas, 0 descartadas)
   Fuente PRECIO_MERCADO:Dosam: OK (0 nuevas, 1 ya vistas, 0 descartadas)
-  Fuente PRECIO_MERCADO:EngelVolkers: OK (9 nuevas, 9 ya vistas, 0 descartadas)
-  Fuente PRECIO_MERCADO:PropertyPartners: OK (0 nuevas, 756 ya vistas, 0 descartadas)
+  Fuente PRECIO_MERCADO:EngelVolkers: OK (0 nuevas, 18 ya vistas, 0 descartadas)
+  Fuente PRECIO_MERCADO:PropertyPartners: OK (0 nuevas, 738 ya vistas, 0 descartadas)
   Fuente PRECIO_MERCADO: OK (511 combinaciones comuna/tipo con datos)
   Fuente PODER_JUDICIAL: OK
   Archivos en: /home/runner/work/remates-chile-dashboard/remates-chile-dashboard/salidas
