@@ -5290,6 +5290,43 @@ def exportar(df, db_path, hay_catastro, estado_fuentes, faltantes):
     df_incompleto_todas_fuentes = df[~(_tiene_rol_exportar & _tiene_dir_exportar)].copy()
     df = df[_tiene_rol_exportar & _tiene_dir_exportar].copy()
 
+    # ---- Coordenadas (pedido de Rodrigo, 2026-10-27, repetido por Álvaro el
+    # 05-11-2026: "siempre en el archivo de resultado" - NO solo en
+    # TOP_CONSOLIDADO/TOP_NUEVO, ampliado el 30-11-2026 a pedido explícito de
+    # Rodrigo y Álvaro para que TGR/MACAL/AVISO completas también las traigan).
+    # Se calcula ACÁ, sobre "df" completo (ya filtrado a solo propiedades con
+    # rol Y dirección - geocodificar una sin dirección no tiene sentido), ANTES
+    # de armar cualquier hoja - así top/cand/rev/todas_tgr/todas_macal/
+    # todas_aviso, que son recortes de este mismo "df", heredan las columnas
+    # "latitud"/"longitud" automáticamente, sin tener que volver a geocodificar
+    # cada una por separado.
+    # Caché PERSISTENTE entre corridas (precio_mercado.geocodificacion_cache,
+    # vive en la misma base que ya se sincroniza sola con la nube): Nominatim
+    # permite máximo 1 consulta por segundo, así que sin esta caché cada
+    # corrida tendría que re-geocodificar TODO de nuevo. Si falla (sin
+    # internet, caché no disponible, etc.), la corrida sigue igual, solo que
+    # sin coordenadas - nunca debe tumbar nada.
+    _cache_geo = {}
+    if PRECIO_MERCADO_DISPONIBLE:
+        try:
+            _cache_geo = precio_mercado.cargar_cache_geo(DATOS)
+        except Exception as e:
+            decir(f"  [COORDENADAS] no pude cargar la caché persistente ({e}); empiezo sin ella esta vez.")
+    _claves_antes_geo = set(_cache_geo.keys())
+    try:
+        import generar_pdf
+        df = generar_pdf.geocodificar_top_nuevo(df, _cache_geo)
+    except Exception as e:
+        decir(f"  [COORDENADAS] no se pudieron calcular coordenadas esta vez ({e}); "
+              f"las hojas se entregan sin ellas.")
+    if PRECIO_MERCADO_DISPONIBLE:
+        try:
+            _cache_geo_nuevo = {k: v for k, v in _cache_geo.items() if k not in _claves_antes_geo}
+            precio_mercado.guardar_cache_geo(DATOS, _cache_geo_nuevo)
+        except Exception as e:
+            decir(f"  [COORDENADAS] no pude guardar la caché persistente ({e}); "
+                  f"la próxima corrida va a tener que calcular de nuevo lo de hoy.")
+
     # Importante: las filas se filtran ANTES de recortar columnas (ordenar_columnas
     # saca columnas internas como EN_TOP/ELEGIBLE_FISCAL/ELEGIBLE_MERCADO que se
     # necesitan aquí mismo para separar las hojas).
@@ -5353,24 +5390,9 @@ def exportar(df, db_path, hay_catastro, estado_fuentes, faltantes):
     cand = cand.drop(columns=["clave_real"])
     top_nuevo = cand[cand["nuevo_hoy"]].sort_values(["fecha_remate", "oportunidad_pct"], ascending=[True, False])
 
-    # ---- Coordenadas (pedido de Rodrigo, 2026-10-27, y pedido de Álvaro otra
-    # vez el 05-11-2026: lo quiere SIEMPRE en el archivo de resultado, no solo
-    # en TOP_NUEVO). Se calcula ACÁ, antes de escribir las hojas, y el PDF más
-    # abajo reutiliza estas mismas columnas en vez de geocodificar de nuevo
-    # (ver geocodificar_top_nuevo en generar_pdf.py). Se usa UNA sola caché
-    # compartida entre TOP_CONSOLIDADO ("top") y TOP_NUEVO, porque suelen
-    # repetir varias propiedades - así no se consulta Nominatim dos veces por
-    # la misma dirección. Si falla (sin internet, etc.), las hojas se
-    # entregan igual, solo que sin latitud/longitud - nunca debe tumbar la
-    # corrida. ----
-    try:
-        import generar_pdf
-        _cache_geo_top = {}
-        top = generar_pdf.geocodificar_top_nuevo(top, _cache_geo_top)
-        top_nuevo = generar_pdf.geocodificar_top_nuevo(top_nuevo, _cache_geo_top)
-    except Exception as e:
-        decir(f"  [COORDENADAS] no se pudieron calcular coordenadas esta vez ({e}); "
-              f"TOP_CONSOLIDADO y TOP_NUEVO se entregan sin ellas.")
+    # (Las coordenadas de top/top_nuevo ya vienen heredadas de "df" - ver el
+    # bloque "Coordenadas" más arriba, justo después de separar completo/
+    # incompleto - no hace falta geocodificar de nuevo acá.)
 
     # ---- Hojas separadas para 2º/3º aviso (pedido de Álvaro, llamada 04-11-2026) ----
     # "n_remate" (1=primer remate, 2=segundo, 3=tercero...) ya se extraía del texto libre
@@ -5422,8 +5444,20 @@ def exportar(df, db_path, hay_catastro, estado_fuentes, faltantes):
         # Las demás hojas usan el formato "definitivo" de Álvaro (ordenar_columnas_alvaro):
         # sus 20 columnas siempre, más las 2 excepciones puntuales de cada hoja (ver
         # comentario de COLUMNAS_FORMATO_ALVARO más arriba).
-        hojas = [("TOP_CONSOLIDADO", renombrar_para_mostrar(ordenar_columnas_alvaro(top, extra=["oportunidad_pct"]))),
-                 ("TOP_NUEVO", renombrar_para_mostrar(ordenar_columnas_alvaro(top_nuevo, extra=["oportunidad_pct"]))),
+        # OJO (30-11-2026, pedido explícito de Rodrigo y de Álvaro): "latitud"/
+        # "longitud" quedaban calculadas pero NUNCA llegaban a verse en ningún
+        # Excel - ordenar_columnas_alvaro() solo deja pasar las columnas de
+        # COLUMNAS_FORMATO_ALVARO más las que se le pasen explícitas en
+        # "extra", y ninguna de las dos listas las traía (ni siquiera en
+        # TOP_CONSOLIDADO/TOP_NUEVO, pese al comentario de arriba). Ahora se
+        # agregan a las 5 hojas pedidas: TOP_CONSOLIDADO, TOP_NUEVO (se
+        # arregla el bug) y TGR/MACAL/AVISO completas (pedido nuevo).
+        # CANDIDATAS, REVISAR e INCOMPLETO quedan igual que antes - no se
+        # pidieron coordenadas ahí.
+        hojas = [("TOP_CONSOLIDADO", renombrar_para_mostrar(ordenar_columnas_alvaro(
+                      top, extra=["oportunidad_pct", "latitud", "longitud"]))),
+                 ("TOP_NUEVO", renombrar_para_mostrar(ordenar_columnas_alvaro(
+                      top_nuevo, extra=["oportunidad_pct", "latitud", "longitud"]))),
                  # CANDIDATAS mantiene oportunidad_pct aunque no sea una de las excepciones
                  # "de revisión humana" - reporte_acumulado.py vuelve a leer esta misma hoja
                  # y necesita esa columna para ordenar el reporte acumulado por oportunidad.
@@ -5431,9 +5465,9 @@ def exportar(df, db_path, hay_catastro, estado_fuentes, faltantes):
                  ("SEGUNDOS_AVISOS", renombrar_para_mostrar(ordenar_columnas_alvaro(segundos_avisos))),
                  ("TERCEROS_AVISOS", renombrar_para_mostrar(ordenar_columnas_alvaro(terceros_avisos))),
                  ("REVISAR", renombrar_para_mostrar(ordenar_columnas_alvaro(rev, extra=["alertas", "motivo_no_elegible"]))),
-                 ("TGR", renombrar_para_mostrar(ordenar_columnas_alvaro(todas_tgr))),
-                 ("MACAL", renombrar_para_mostrar(ordenar_columnas_alvaro(todas_macal))),
-                 ("AVISO", renombrar_para_mostrar(ordenar_columnas_alvaro(todas_aviso))),
+                 ("TGR", renombrar_para_mostrar(ordenar_columnas_alvaro(todas_tgr, extra=["latitud", "longitud"]))),
+                 ("MACAL", renombrar_para_mostrar(ordenar_columnas_alvaro(todas_macal, extra=["latitud", "longitud"]))),
+                 ("AVISO", renombrar_para_mostrar(ordenar_columnas_alvaro(todas_aviso, extra=["latitud", "longitud"]))),
                  ("INCOMPLETO", incompleto_aviso),
                  ("RESUMEN", resumen)]
         for nombre, d in hojas:

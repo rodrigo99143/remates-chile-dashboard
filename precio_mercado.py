@@ -109,6 +109,71 @@ def generar_id(*partes):
 
 
 # ------------------------------------------------------------------------------
+# CACHÉ PERSISTENTE DE COORDENADAS (pedido de Rodrigo, 30-11-2026: Álvaro
+# pidió expresamente que las coordenadas estén en TODAS las hojas -
+# TGR/MACAL/AVISO completas, no solo en TOP_CONSOLIDADO/TOP_NUEVO -, y
+# Nominatim permite como máximo 1 consulta por segundo. Sin esta caché, cada
+# corrida tendría que volver a geocodificar TODAS las direcciones desde cero,
+# sumando varios minutos reales cada vez. Vive en la misma base de datos que
+# precio_mercado.db, que ya se sincroniza sola con la nube en cada corrida -
+# así una dirección geocodificada una vez queda disponible para siempre,
+# incluso si la propiedad deja de ser "nueva" y vuelve a aparecer semanas
+# después.
+# ------------------------------------------------------------------------------
+
+def cargar_cache_geo(carpeta_datos):
+    """Devuelve {clave: (lat, lon) o None} con todo lo ya geocodificado en
+    corridas anteriores. clave = "direccion, comuna, Chile", igual a la que
+    usa _geocodificar() en generar_pdf.py."""
+    conexion, cursor = conectar_bd_mercado(carpeta_datos)
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS geocodificacion_cache (
+            clave TEXT PRIMARY KEY,
+            latitud REAL,
+            longitud REAL,
+            actualizado TEXT
+        )
+    """)
+    conexion.commit()
+    cursor.execute("SELECT clave, latitud, longitud FROM geocodificacion_cache")
+    cache = {}
+    for clave, lat, lon in cursor.fetchall():
+        cache[clave] = (lat, lon) if (lat is not None and lon is not None) else None
+    conexion.close()
+    return cache
+
+
+def guardar_cache_geo(carpeta_datos, cache_nuevo):
+    """Guarda SOLO las entradas nuevas de esta corrida (cache_nuevo: dict
+    {clave: (lat, lon) o None}) - las que ya estaban no hace falta
+    reescribirlas. Si falla (ej. sin espacio, bd bloqueada), no tumba la
+    corrida: las coordenadas ya quedaron en el Excel de todos modos, solo que
+    la próxima corrida las va a tener que calcular de nuevo."""
+    if not cache_nuevo:
+        return
+    conexion, cursor = conectar_bd_mercado(carpeta_datos)
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS geocodificacion_cache (
+            clave TEXT PRIMARY KEY,
+            latitud REAL,
+            longitud REAL,
+            actualizado TEXT
+        )
+    """)
+    hoy = dt.date.today().isoformat()
+    for clave, coords in cache_nuevo.items():
+        lat, lon = coords if coords else (None, None)
+        cursor.execute("""
+            INSERT INTO geocodificacion_cache (clave, latitud, longitud, actualizado)
+            VALUES (?, ?, ?, ?)
+            ON CONFLICT(clave) DO UPDATE SET latitud=excluded.latitud, longitud=excluded.longitud,
+                actualizado=excluded.actualizado
+        """, (clave, lat, lon, hoy))
+    conexion.commit()
+    conexion.close()
+
+
+# ------------------------------------------------------------------------------
 # AVISOS SEMANALES YA PROCESADOS (para la regla "forzar el top 3 de avisos
 # NUEVOS", pedida por Rodrigo el 2026-10-09)
 # ------------------------------------------------------------------------------
