@@ -14,88 +14,88 @@ Paso 1 de 4: catastro nacional del SII
   Leyendo BRORGA2441AL_NAC_2026_2 (93 MB)...
     11,718,011 líneas de construcción cargadas...    12,218,011 líneas de construcción cargadas...    12,695,895 líneas de construcción cargadas...
   Sumando superficie construida y buscando el año más antiguo por propiedad...
-  Base lista: 9,655,566 predios, 12,695,895 líneas de construcción, en 133 segundos.
+  Base lista: 9,655,566 predios, 12,695,895 líneas de construcción, en 101 segundos.
 
 Paso 2 de 4: barrido en vivo de las fuentes
 
   [TGR] descargando remates EN VIVO...
     Intento 1/3...
-  [TGR] OK: 463 registros
+  [TGR] OK: 431 registros
 
   [MACAL] barrido completo de macal.cl...
-  Macal: 158 fichas encontradas en el listado. Leyendo cada una...
-    25/158 fichas...    50/158 fichas...    75/158 fichas...    100/158 fichas...    125/158 fichas...    150/158 fichas...
-  [MACAL] OK: 158 propiedades
+  Macal: 202 fichas encontradas en el listado. Leyendo cada una...
+    25/202 fichas...    50/202 fichas...    75/202 fichas...    100/202 fichas...    125/202 fichas...    150/202 fichas...    175/202 fichas...    200/202 fichas...
+  [MACAL] OK: 202 propiedades
 
   [AVISOS] leyendo resúmenes .docx...
-  [AVISOS] OK: 1035 avisos
-  [IA-AVISOS] resumen real de esta corrida: rescatados con ROL (llamada nueva): 0 | consultados, sin ROL de verdad (llamada nueva): 0 | fallidos (error técnico, se reintenta la próxima vez): 0 | ya en caché con ROL (de otra corrida): 94 | ya en caché sin ROL (de otra corrida): 669 | sin cliente disponible: 0
-  [AVISOS] ningún archivo nuevo esta semana (ya se usaron todos en una corrida anterior) - no se fuerza el top 3 de avisos.
+  [AVISOS] OK: 1186 avisos
+  [IA-AVISOS] resumen real de esta corrida: rescatados con ROL (llamada nueva): 15 | consultados, sin ROL de verdad (llamada nueva): 70 | fallidos (error técnico, se reintenta la próxima vez): 0 | ya en caché con ROL (de otra corrida): 94 | ya en caché sin ROL (de otra corrida): 669 | sin cliente disponible: 0
+  [AVISOS] archivo(s) NUEVO(s) esta semana (no en una corrida anterior): INFORME_02-12-2026_AL_03-12-2026.docx, INFORME_04-12-2026_AL_06-12-2026.docx
 
   [PRECIO_MERCADO] actualizando base propia de precios de mercado...
   [PRECIO_MERCADO: ChilePropiedades] barriendo...
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/concepcion/0
-    [DIAG]   HTML recibido: 155,033 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 157,249 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 184
-    [DIAG]   -> con precio Y m2 detectados: 40
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
-    [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
+    [DIAG]   -> con precio Y m2 detectados: 42
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 42
+    [DIAG]   -> de esos, con comuna reconocida: 42 (= 42 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/concepcion/0
-    [DIAG]   HTML recibido: 150,588 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 190
+    [DIAG]   HTML recibido: 150,386 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 188
     [DIAG]   -> con precio Y m2 detectados: 32
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 32
     [DIAG]   -> de esos, con comuna reconocida: 32 (= 32 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/talcahuano/0
-    [DIAG]   HTML recibido: 161,043 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 159,481 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 183
     [DIAG]   -> con precio Y m2 detectados: 41
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 41
     [DIAG]   -> de esos, con comuna reconocida: 41 (= 41 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/talcahuano/0
-    [DIAG]   HTML recibido: 151,476 caracteres | bloques article/li/div en la página: 304
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 183
+    [DIAG]   HTML recibido: 151,971 caracteres | bloques article/li/div en la página: 306
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 181
     [DIAG]   -> con precio Y m2 detectados: 42
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 42
     [DIAG]   -> de esos, con comuna reconocida: 42 (= 42 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/san-pedro-de-la-paz/0
-    [DIAG]   HTML recibido: 163,054 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 163,427 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 186
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/san-pedro-de-la-paz/0
-    [DIAG]   HTML recibido: 154,014 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 186
-    [DIAG]   -> con precio Y m2 detectados: 40
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
-    [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
-    [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/chiguayante/0
-    [DIAG]   HTML recibido: 160,880 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 181
-    [DIAG]   -> con precio Y m2 detectados: 40
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
-    [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
-    [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/chiguayante/0
-    [DIAG]   HTML recibido: 153,612 caracteres | bloques article/li/div en la página: 306
+    [DIAG]   HTML recibido: 156,982 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 184
     [DIAG]   -> con precio Y m2 detectados: 42
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 42
     [DIAG]   -> de esos, con comuna reconocida: 42 (= 42 avisos aprovechables)
+    [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/chiguayante/0
+    [DIAG]   HTML recibido: 163,891 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 182
+    [DIAG]   -> con precio Y m2 detectados: 44
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 44
+    [DIAG]   -> de esos, con comuna reconocida: 44 (= 44 avisos aprovechables)
+    [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/chiguayante/0
+    [DIAG]   HTML recibido: 154,852 caracteres | bloques article/li/div en la página: 306
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 178
+    [DIAG]   -> con precio Y m2 detectados: 36
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
+    [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/hualpen/0
-    [DIAG]   HTML recibido: 161,010 caracteres | bloques article/li/div en la página: 304
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 183
+    [DIAG]   HTML recibido: 160,063 caracteres | bloques article/li/div en la página: 304
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 181
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/hualpen/0
-    [DIAG]   HTML recibido: 150,527 caracteres | bloques article/li/div en la página: 302
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 185
-    [DIAG]   -> con precio Y m2 detectados: 40
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
-    [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
+    [DIAG]   HTML recibido: 150,089 caracteres | bloques article/li/div en la página: 302
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 184
+    [DIAG]   -> con precio Y m2 detectados: 36
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
+    [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/coronel/0
-    [DIAG]   HTML recibido: 160,477 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 162,295 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 183
     [DIAG]   -> con precio Y m2 detectados: 42
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 42
@@ -113,26 +113,26 @@ Paso 2 de 4: barrido en vivo de las fuentes
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 28
     [DIAG]   -> de esos, con comuna reconocida: 28 (= 28 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/santiago/0
-    [DIAG]   HTML recibido: 146,619 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 197
+    [DIAG]   HTML recibido: 146,448 caracteres | bloques article/li/div en la página: 309
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 196
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/providencia/0
-    [DIAG]   HTML recibido: 154,071 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 157,346 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 189
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/providencia/0
-    [DIAG]   HTML recibido: 152,896 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 151,298 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 195
     [DIAG]   -> con precio Y m2 detectados: 42
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 42
     [DIAG]   -> de esos, con comuna reconocida: 42 (= 42 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/las-condes/0
-    [DIAG]   HTML recibido: 162,160 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 191
+    [DIAG]   HTML recibido: 161,919 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 190
     [DIAG]   -> con precio Y m2 detectados: 42
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 42
     [DIAG]   -> de esos, con comuna reconocida: 42 (= 42 avisos aprovechables)
@@ -143,116 +143,116 @@ Paso 2 de 4: barrido en vivo de las fuentes
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/nunoa/0
-    [DIAG]   HTML recibido: 160,352 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 195
+    [DIAG]   HTML recibido: 159,837 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 192
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/nunoa/0
-    [DIAG]   HTML recibido: 153,547 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 196
-    [DIAG]   -> con precio Y m2 detectados: 32
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 32
-    [DIAG]   -> de esos, con comuna reconocida: 32 (= 32 avisos aprovechables)
-    [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/maipu/0
-    [DIAG]   HTML recibido: 162,291 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 192
-    [DIAG]   -> con precio Y m2 detectados: 40
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
-    [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
-    [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/maipu/0
-    [DIAG]   HTML recibido: 149,308 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 189
+    [DIAG]   HTML recibido: 153,144 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 193
     [DIAG]   -> con precio Y m2 detectados: 36
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
     [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
-    [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/puente-alto/0
-    [DIAG]   HTML recibido: 165,683 caracteres | bloques article/li/div en la página: 308
+    [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/maipu/0
+    [DIAG]   HTML recibido: 161,636 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 193
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
-    [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/puente-alto/0
-    [DIAG]   HTML recibido: 156,351 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 189
+    [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/maipu/0
+    [DIAG]   HTML recibido: 150,751 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 191
+    [DIAG]   -> con precio Y m2 detectados: 36
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
+    [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
+    [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/puente-alto/0
+    [DIAG]   HTML recibido: 164,934 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 197
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
+    [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/puente-alto/0
+    [DIAG]   HTML recibido: 153,951 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 190
+    [DIAG]   -> con precio Y m2 detectados: 42
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 42
+    [DIAG]   -> de esos, con comuna reconocida: 42 (= 42 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/la-florida/0
-    [DIAG]   HTML recibido: 164,041 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 194
+    [DIAG]   HTML recibido: 163,398 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 193
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/la-florida/0
-    [DIAG]   HTML recibido: 153,077 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 196
+    [DIAG]   HTML recibido: 153,381 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 195
     [DIAG]   -> con precio Y m2 detectados: 36
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
     [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/vitacura/0
-    [DIAG]   HTML recibido: 163,155 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 185
+    [DIAG]   HTML recibido: 163,699 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 188
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/vitacura/0
-    [DIAG]   HTML recibido: 158,315 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 188
-    [DIAG]   -> con precio Y m2 detectados: 37
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 37
-    [DIAG]   -> de esos, con comuna reconocida: 37 (= 37 avisos aprovechables)
+    [DIAG]   HTML recibido: 158,173 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 194
+    [DIAG]   -> con precio Y m2 detectados: 40
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
+    [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/valparaiso/0
-    [DIAG]   HTML recibido: 157,468 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 195
+    [DIAG]   HTML recibido: 155,591 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 193
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/valparaiso/0
-    [DIAG]   HTML recibido: 145,319 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 192
-    [DIAG]   -> con precio Y m2 detectados: 33
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 33
-    [DIAG]   -> de esos, con comuna reconocida: 33 (= 33 avisos aprovechables)
+    [DIAG]   HTML recibido: 145,773 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 187
+    [DIAG]   -> con precio Y m2 detectados: 32
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 32
+    [DIAG]   -> de esos, con comuna reconocida: 32 (= 32 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/vina-del-mar/0
-    [DIAG]   HTML recibido: 161,471 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 162,142 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 193
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/vina-del-mar/0
-    [DIAG]   HTML recibido: 155,014 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 193
-    [DIAG]   -> con precio Y m2 detectados: 36
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
-    [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
+    [DIAG]   HTML recibido: 152,167 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 194
+    [DIAG]   -> con precio Y m2 detectados: 40
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
+    [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/concon/0
-    [DIAG]   HTML recibido: 160,978 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 159,482 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 191
-    [DIAG]   -> con precio Y m2 detectados: 43
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 43
-    [DIAG]   -> de esos, con comuna reconocida: 43 (= 43 avisos aprovechables)
+    [DIAG]   -> con precio Y m2 detectados: 41
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 41
+    [DIAG]   -> de esos, con comuna reconocida: 41 (= 41 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/concon/0
-    [DIAG]   HTML recibido: 155,258 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 155,661 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 191
     [DIAG]   -> con precio Y m2 detectados: 32
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 32
     [DIAG]   -> de esos, con comuna reconocida: 32 (= 32 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/quilpue/0
-    [DIAG]   HTML recibido: 162,272 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 161,857 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 193
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/quilpue/0
-    [DIAG]   HTML recibido: 153,330 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 153,555 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 190
     [DIAG]   -> con precio Y m2 detectados: 37
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 37
     [DIAG]   -> de esos, con comuna reconocida: 37 (= 37 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/san-antonio/0
-    [DIAG]   HTML recibido: 157,889 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 186
+    [DIAG]   HTML recibido: 156,417 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 185
     [DIAG]   -> con precio Y m2 detectados: 36
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
     [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
@@ -263,35 +263,35 @@ Paso 2 de 4: barrido en vivo de las fuentes
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
     [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/la-serena/0
-    [DIAG]   HTML recibido: 162,884 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 164,008 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 193
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/la-serena/0
-    [DIAG]   HTML recibido: 154,789 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 190
+    [DIAG]   HTML recibido: 154,587 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 188
     [DIAG]   -> con precio Y m2 detectados: 36
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
     [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/antofagasta/0
-    [DIAG]   HTML recibido: 158,831 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 158,702 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 187
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/antofagasta/0
-    [DIAG]   HTML recibido: 153,805 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 189
+    [DIAG]   HTML recibido: 153,989 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 191
     [DIAG]   -> con precio Y m2 detectados: 36
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
     [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/temuco/0
-    [DIAG]   HTML recibido: 162,918 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   HTML recibido: 161,658 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 193
-    [DIAG]   -> con precio Y m2 detectados: 40
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
-    [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
+    [DIAG]   -> con precio Y m2 detectados: 36
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
+    [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/temuco/0
     [DIAG]   HTML recibido: 148,830 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 188
@@ -299,41 +299,41 @@ Paso 2 de 4: barrido en vivo de las fuentes
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 32
     [DIAG]   -> de esos, con comuna reconocida: 32 (= 32 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/rancagua/0
-    [DIAG]   HTML recibido: 161,268 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 187
+    [DIAG]   HTML recibido: 159,686 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 189
     [DIAG]   -> con precio Y m2 detectados: 40
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
     [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
     [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/rancagua/0
-    [DIAG]   HTML recibido: 151,401 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 187
-    [DIAG]   -> con precio Y m2 detectados: 40
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
-    [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
-    [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/talca/0
-    [DIAG]   HTML recibido: 160,492 caracteres | bloques article/li/div en la página: 308
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 190
+    [DIAG]   HTML recibido: 149,531 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 181
     [DIAG]   -> con precio Y m2 detectados: 36
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
     [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
-    [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/talca/0
-    [DIAG]   HTML recibido: 155,192 caracteres | bloques article/li/div en la página: 308
+    [DIAG] https://chilepropiedades.cl/propiedades/venta/casa/talca/0
+    [DIAG]   HTML recibido: 161,808 caracteres | bloques article/li/div en la página: 308
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 187
-    [DIAG]   -> con precio Y m2 detectados: 40
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 40
-    [DIAG]   -> de esos, con comuna reconocida: 40 (= 40 avisos aprovechables)
-  [PRECIO_MERCADO: ChilePropiedades] OK: 6 nuevas, 1806 ya vistas, 0 descartadas
+    [DIAG]   -> con precio Y m2 detectados: 38
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 38
+    [DIAG]   -> de esos, con comuna reconocida: 38 (= 38 avisos aprovechables)
+    [DIAG] https://chilepropiedades.cl/propiedades/venta/departamento/talca/0
+    [DIAG]   HTML recibido: 151,845 caracteres | bloques article/li/div en la página: 308
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 185
+    [DIAG]   -> con precio Y m2 detectados: 36
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 36
+    [DIAG]   -> de esos, con comuna reconocida: 36 (= 36 avisos aprovechables)
+  [PRECIO_MERCADO: ChilePropiedades] OK: 126 nuevas, 1684 ya vistas, 0 descartadas
   [PRECIO_MERCADO: TopPropiedades] barriendo...
     [DIAG] https://www.toppropiedades.cl/propiedades/venta
-    [DIAG]   HTML recibido: 283,734 caracteres | bloques article/li/div en la página: 400
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 71
-    [DIAG]   -> con precio Y m2 detectados: 2
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 2
-    [DIAG]   -> de esos, con comuna reconocida: 2 (= 2 avisos aprovechables)
-  [PRECIO_MERCADO: TopPropiedades] OK: 0 nuevas, 2 ya vistas, 0 descartadas
+    [DIAG]   HTML recibido: 282,287 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 78
+    [DIAG]   -> con precio Y m2 detectados: 1
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 1
+    [DIAG]   -> de esos, con comuna reconocida: 1 (= 1 avisos aprovechables)
+  [PRECIO_MERCADO: TopPropiedades] OK: 0 nuevas, 1 ya vistas, 0 descartadas
   [PRECIO_MERCADO: Procasa] barriendo...
     [DIAG] https://www.procasa.cl/Todos_los_tipos/Venta/Todas_las_comunas
-    [DIAG]   HTML recibido: 98,736 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 98,737 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 121
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
@@ -359,30 +359,30 @@ Call log:
   [PRECIO_MERCADO: Doomos] OK: 0 nuevas, 0 ya vistas, 0 descartadas
   [PRECIO_MERCADO: Inmoclick] barriendo...
     [DIAG] https://www.inmoclick.cl/casas-en-venta
-    [DIAG]   HTML recibido: 324,275 caracteres | bloques article/li/div en la página: 254
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 45
-    [DIAG]   -> con precio Y m2 detectados: 0
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
-    [DIAG]   -> de esos, con comuna reconocida: 0 (= 0 avisos aprovechables)
-    [DIAG]   EJEMPLOS de texto que NO se reconoció como precio+m2 (para ajustar la búsqueda):
-    [DIAG]     #1: 'Casas en venta BÃºsquedas relacionadas 3 dormitorios Casas en venta con 3 dormitorios 3 dorm. con cochera Casas en venta con 3 dormitorios con cochera 4 ambientes Casas en venta con 4 ambientes GBA Zo'
-    [DIAG]     #2: '3 dormitorios Casas en venta con 3 dormitorios'
-    [DIAG]     #3: '3 dorm. con cochera Casas en venta con 3 dormitorios con cochera'
-    [DIAG] https://www.inmoclick.cl/departamentos-en-venta
-    [DIAG]   HTML recibido: 324,875 caracteres | bloques article/li/div en la página: 257
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 57
+    [DIAG]   HTML recibido: 502,096 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 186
     [DIAG]   -> con precio Y m2 detectados: 3
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 3
     [DIAG]   -> de esos, con comuna reconocida: 0 (= 0 avisos aprovechables)
     [DIAG]   EJEMPLOS de texto con tipo reconocido pero SIN comuna detectada:
-    [DIAG]     #1: 'APTO CRÃ\x89DITO Departamento en venta Escobar, G.B.A. Zona Norte CÃ©sar DÃ\xadaz 343, 2Âº Piso DEPARTAMENTO CENTRICO!!!\n\nDos ambientes.\nLiving comedor luminoso con A/C frio-calor.\nCocina amoblada con artef'
-    [DIAG]     #2: 'Departamento en venta Escobar, G.B.A. Zona Norte CÃ©sar DÃ\xadaz 343, 2Âº Piso DEPARTAMENTO CENTRICO!!!\n\nDos ambientes.\nLiving comedor luminoso con A/C frio-calor.\nCocina amoblada con artefacto de cocina'
-    [DIAG]     #3: 'Departamento en venta Escobar, G.B.A. Zona Norte CÃ©sar DÃ\xadaz 343, 2Âº Piso DEPARTAMENTO CENTRICO!!!\n\nDos ambientes.\nLiving comedor luminoso con A/C frio-calor.\nCocina amoblada con artefacto de cocina'
+    [DIAG]     #1: 'Casa en venta Escobar, G.B.A. Zona Norte Tapia de Cruz 2377 CASA EN VENTA EN ESCOBARLiving-comedor. Cocina integrada con artefacto de cocina y campana.\nUn dormitorio amplio. BaÃ±o completo con ducha.\n'
+    [DIAG]     #2: 'Casa en venta Escobar, G.B.A. Zona Norte Tapia de Cruz 2377 CASA EN VENTA EN ESCOBARLiving-comedor. Cocina integrada con artefacto de cocina y campana.\nUn dormitorio amplio. BaÃ±o completo con ducha.\n'
+    [DIAG]     #3: 'Casa en venta Escobar, G.B.A. Zona Norte Tapia de Cruz 2377 CASA EN VENTA EN ESCOBARLiving-comedor. Cocina integrada con artefacto de cocina y campana.\nUn dormitorio amplio. BaÃ±o completo con ducha.\n'
+    [DIAG] https://www.inmoclick.cl/departamentos-en-venta
+    [DIAG]   HTML recibido: 470,063 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 197
+    [DIAG]   -> con precio Y m2 detectados: 0
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
+    [DIAG]   -> de esos, con comuna reconocida: 0 (= 0 avisos aprovechables)
+    [DIAG]   EJEMPLOS de texto que NO se reconoció como precio+m2 (para ajustar la búsqueda):
+    [DIAG]     #1: 'Departamentos en venta BÃºsquedas relacionadas 1 dormitorio Departamentos en venta con 1 dormitorio A estrenar Departamentos en venta a estrenar 2 ambientes Departamentos en venta con 2 ambientes Capi'
+    [DIAG]     #2: '1 dormitorio Departamentos en venta con 1 dormitorio'
+    [DIAG]     #3: 'A estrenar Departamentos en venta a estrenar'
   [PRECIO_MERCADO: Inmoclick] OK: 0 nuevas, 0 ya vistas, 0 descartadas
   [PRECIO_MERCADO: ProUrbano] barriendo...
     [DIAG] https://www.prourbano.cl/s/casa/venta?id_property_type=1&business_type%5B0%5D=for_sale
-    [DIAG]   HTML recibido: 595,024 caracteres | bloques article/li/div en la página: 400
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 120
+    [DIAG]   HTML recibido: 602,812 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 119
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
     [DIAG]   -> de esos, con comuna reconocida: 0 (= 0 avisos aprovechables)
@@ -391,8 +391,8 @@ Call log:
     [DIAG]     #2: 'escribenos@prourbanogroup.com +56942004000 Select Language \u200b ▼'
     [DIAG]     #3: 'escribenos@prourbanogroup.com +56942004000 Select Language \u200b ▼'
     [DIAG] https://www.prourbano.cl/s/departamento/venta?id_property_type=2&business_type%5B0%5D=for_sale
-    [DIAG]   HTML recibido: 595,461 caracteres | bloques article/li/div en la página: 400
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 120
+    [DIAG]   HTML recibido: 603,118 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 119
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
     [DIAG]   -> de esos, con comuna reconocida: 0 (= 0 avisos aprovechables)
@@ -403,7 +403,7 @@ Call log:
   [PRECIO_MERCADO: ProUrbano] OK: 0 nuevas, 0 ya vistas, 0 descartadas
   [PRECIO_MERCADO: Bernal] barriendo...
     [DIAG] https://bernalpropiedades.cl/resultados-de-la-busqueda/?es_category%5B0%5D=10
-    [DIAG]   HTML recibido: 354,180 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 354,189 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 105
     [DIAG]   -> con precio Y m2 detectados: 5
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 5
@@ -411,7 +411,7 @@ Call log:
   [PRECIO_MERCADO: Bernal] OK: 0 nuevas, 5 ya vistas, 0 descartadas
   [PRECIO_MERCADO: Paz] barriendo...
     [DIAG] https://www.paz.cl/proyectos
-    [DIAG]   HTML recibido: 207,751 caracteres | bloques article/li/div en la página: 200
+    [DIAG]   HTML recibido: 207,856 caracteres | bloques article/li/div en la página: 200
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 110
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
@@ -423,7 +423,7 @@ Call log:
   [PRECIO_MERCADO: Paz] OK: 0 nuevas, 0 ya vistas, 0 descartadas
   [PRECIO_MERCADO: Siena] barriendo...
     [DIAG] https://www.siena.cl/casas/
-    [DIAG]   HTML recibido: 172,759 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 172,349 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 170
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
@@ -433,7 +433,7 @@ Call log:
     [DIAG]     #2: 'Menu PROYECTO ESPACIOS COMUNES CASAS ENTORNO FINANCIAMIENTO Cotiza ahora ➔'
     [DIAG]     #3: 'Menu PROYECTO ESPACIOS COMUNES CASAS ENTORNO FINANCIAMIENTO Cotiza ahora ➔'
     [DIAG] https://www.siena.cl/departamentos/
-    [DIAG]   HTML recibido: 60,983 caracteres | bloques article/li/div en la página: 143
+    [DIAG]   HTML recibido: 60,676 caracteres | bloques article/li/div en la página: 143
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 66
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
@@ -445,8 +445,8 @@ Call log:
   [PRECIO_MERCADO: Siena] OK: 0 nuevas, 0 ya vistas, 0 descartadas
   [PRECIO_MERCADO: Castro] barriendo...
     [DIAG] https://castropropiedades.cl/wordpress/index.php/propiedades/
-    [DIAG]   HTML recibido: 37,752 caracteres | bloques article/li/div en la página: 102
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 28
+    [DIAG]   HTML recibido: 38,395 caracteres | bloques article/li/div en la página: 102
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 22
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
     [DIAG]   -> de esos, con comuna reconocida: 0 (= 0 avisos aprovechables)
@@ -457,13 +457,13 @@ Call log:
   [PRECIO_MERCADO: Castro] OK: 0 nuevas, 0 ya vistas, 0 descartadas
   [PRECIO_MERCADO: Maitencillo] barriendo...
     [DIAG] https://maitencillopropiedades.cl/casa/
-    [DIAG]   HTML recibido: 164,840 caracteres | bloques article/li/div en la página: 252
+    [DIAG]   HTML recibido: 164,838 caracteres | bloques article/li/div en la página: 252
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 76
     [DIAG]   -> con precio Y m2 detectados: 8
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 8
     [DIAG]   -> de esos, con comuna reconocida: 8 (= 8 avisos aprovechables)
     [DIAG] https://maitencillopropiedades.cl/departamentos/
-    [DIAG]   HTML recibido: 133,579 caracteres | bloques article/li/div en la página: 158
+    [DIAG]   HTML recibido: 133,577 caracteres | bloques article/li/div en la página: 158
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 67
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
@@ -475,7 +475,7 @@ Call log:
   [PRECIO_MERCADO: Maitencillo] OK: 0 nuevas, 8 ya vistas, 0 descartadas
   [PRECIO_MERCADO: GrupoPremium] barriendo...
     [DIAG] https://gpremium.cl/comprar-una-propiedad/
-    [DIAG]   HTML recibido: 169,488 caracteres | bloques article/li/div en la página: 207
+    [DIAG]   HTML recibido: 169,685 caracteres | bloques article/li/div en la página: 207
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 121
     [DIAG]   -> con precio Y m2 detectados: 0
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
@@ -498,86 +498,75 @@ Call log:
     [DIAG]     #3: 'ADD ANYTHING HERE OR JUST REMOVE IT… Search Login / Register Sign in Create an Account Nombre de usuario o correo electrónico * Password * Log in Lost your password? Remember me'
   [PRECIO_MERCADO: COPROCH] OK: 0 nuevas, 0 ya vistas, 0 descartadas
   [PRECIO_MERCADO: Dosam] barriendo...
-    [DIAG] https://dosampropiedades.cl/?al_product-cat=casas-2
-    [DIAG]   HTML recibido: 91,448 caracteres | bloques article/li/div en la página: 146
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 64
-    [DIAG]   -> con precio Y m2 detectados: 0
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 0
-    [DIAG]   -> de esos, con comuna reconocida: 0 (= 0 avisos aprovechables)
-    [DIAG]   EJEMPLOS de texto que NO se reconoció como precio+m2 (para ajustar la búsqueda):
-    [DIAG]     #1: 'Dosam Corredores Digitales SpA – Corredora de Propiedades en Arica, Iquique y Santiago Gestión Inmobiliaria Chile Alternar la navegación Home Quiénes Somos Ciudades Arica Iquique Valparaíso Santiago T'
-    [DIAG]     #2: 'Dosam Corredores Digitales SpA – Corredora de Propiedades en Arica, Iquique y Santiago Gestión Inmobiliaria Chile Alternar la navegación'
-    [DIAG]     #3: 'Dosam Corredores Digitales SpA – Corredora de Propiedades en Arica, Iquique y Santiago Gestión Inmobiliaria Chile'
-    [DIAG] https://dosampropiedades.cl/?al_product-cat=departamentos-2
-    [DIAG]   HTML recibido: 96,362 caracteres | bloques article/li/div en la página: 158
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 73
-    [DIAG]   -> con precio Y m2 detectados: 1
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 1
-    [DIAG]   -> de esos, con comuna reconocida: 1 (= 1 avisos aprovechables)
-  [PRECIO_MERCADO: Dosam] OK: 0 nuevas, 1 ya vistas, 0 descartadas
+    [DIAG] https://dosampropiedades.cl/?al_product-cat=casas-2 -> FALLÓ el pedido: ConnectionError: HTTPSConnectionPool(host='dosampropiedades.cl', port=443): Max retries exceeded with url: /?al_product-cat=casas-2 (Caused by NameResolutionError("HTTPSConnection(host='dosampropiedades.cl', port=443): Failed to resolve 'dosampropiedades.cl' ([Errno -2] Name or service not known)"))
+    [DIAG] https://dosampropiedades.cl/?al_product-cat=departamentos-2 -> FALLÓ el pedido: ConnectionError: HTTPSConnectionPool(host='dosampropiedades.cl', port=443): Max retries exceeded with url: /?al_product-cat=departamentos-2 (Caused by NameResolutionError("HTTPSConnection(host='dosampropiedades.cl', port=443): Failed to resolve 'dosampropiedades.cl' ([Errno -2] Name or service not known)"))
+  [PRECIO_MERCADO: Dosam] OK: 0 nuevas, 0 ya vistas, 0 descartadas
   [PRECIO_MERCADO: EngelVolkers] barriendo...
     [DIAG] https://www.engelvoelkers.com/cl/en/properties/res/sale/apartment
-    [DIAG]   HTML recibido: 806,011 caracteres | bloques article/li/div en la página: 400
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 117
+    [DIAG]   HTML recibido: 809,891 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 116
     [DIAG]   -> con precio Y m2 detectados: 14
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 8
-    [DIAG]   -> de esos, con comuna reconocida: 8 (= 8 avisos aprovechables)
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 12
+    [DIAG]   -> de esos, con comuna reconocida: 12 (= 12 avisos aprovechables)
     [DIAG] https://www.engelvoelkers.com/cl/en/properties/res/sale/house
-    [DIAG]   HTML recibido: 868,128 caracteres | bloques article/li/div en la página: 400
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 119
-    [DIAG]   -> con precio Y m2 detectados: 14
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 10
-    [DIAG]   -> de esos, con comuna reconocida: 10 (= 10 avisos aprovechables)
-  [PRECIO_MERCADO: EngelVolkers] OK: 0 nuevas, 18 ya vistas, 0 descartadas
+    [DIAG]   HTML recibido: 867,888 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 123
+    [DIAG]   -> con precio Y m2 detectados: 8
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 6
+    [DIAG]   -> de esos, con comuna reconocida: 6 (= 6 avisos aprovechables)
+  [PRECIO_MERCADO: EngelVolkers] OK: 9 nuevas, 9 ya vistas, 0 descartadas
   [PRECIO_MERCADO: PropertyPartners] barriendo...
     [DIAG] https://ppartnersgroup.com/es-cl/search/venta/departamento/region-metropolitana-de-santiago
-    [DIAG]   HTML recibido: 406,708 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 405,773 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 216
     [DIAG]   -> con precio Y m2 detectados: 144
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 108
-    [DIAG]   -> de esos, con comuna reconocida: 108 (= 108 avisos aprovechables)
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 102
+    [DIAG]   -> de esos, con comuna reconocida: 102 (= 102 avisos aprovechables)
     [DIAG] https://ppartnersgroup.com/es-cl/search/venta/casa/region-metropolitana-de-santiago
-    [DIAG]   HTML recibido: 410,979 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 408,612 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 217
     [DIAG]   -> con precio Y m2 detectados: 144
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 120
-    [DIAG]   -> de esos, con comuna reconocida: 120 (= 120 avisos aprovechables)
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 132
+    [DIAG]   -> de esos, con comuna reconocida: 132 (= 132 avisos aprovechables)
     [DIAG] https://ppartnersgroup.com/es-cl/search/venta/departamento/region-de-valparaiso
-    [DIAG]   HTML recibido: 415,975 caracteres | bloques article/li/div en la página: 400
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 214
+    [DIAG]   HTML recibido: 415,640 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 213
     [DIAG]   -> con precio Y m2 detectados: 144
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 120
     [DIAG]   -> de esos, con comuna reconocida: 120 (= 120 avisos aprovechables)
     [DIAG] https://ppartnersgroup.com/es-cl/search/venta/casa/region-de-valparaiso
-    [DIAG]   HTML recibido: 407,731 caracteres | bloques article/li/div en la página: 400
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 208
-    [DIAG]   -> con precio Y m2 detectados: 116
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 110
-    [DIAG]   -> de esos, con comuna reconocida: 110 (= 110 avisos aprovechables)
+    [DIAG]   HTML recibido: 406,144 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 209
+    [DIAG]   -> con precio Y m2 detectados: 112
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 86
+    [DIAG]   -> de esos, con comuna reconocida: 86 (= 86 avisos aprovechables)
     [DIAG] https://ppartnersgroup.com/es-cl/search/venta/departamento/region-del-bio-bio
-    [DIAG]   HTML recibido: 406,978 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   HTML recibido: 407,181 caracteres | bloques article/li/div en la página: 400
     [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 213
     [DIAG]   -> con precio Y m2 detectados: 142
     [DIAG]   -> de esos, con tipo de propiedad reconocido: 142
     [DIAG]   -> de esos, con comuna reconocida: 142 (= 142 avisos aprovechables)
     [DIAG] https://ppartnersgroup.com/es-cl/search/venta/casa/region-del-bio-bio
-    [DIAG]   HTML recibido: 411,562 caracteres | bloques article/li/div en la página: 400
-    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 221
+    [DIAG]   HTML recibido: 411,262 caracteres | bloques article/li/div en la página: 400
+    [DIAG]   de tamaño razonable (20-600 caracteres, sin 'arriendo'): 220
     [DIAG]   -> con precio Y m2 detectados: 144
-    [DIAG]   -> de esos, con tipo de propiedad reconocido: 138
-    [DIAG]   -> de esos, con comuna reconocida: 138 (= 138 avisos aprovechables)
-  [PRECIO_MERCADO: PropertyPartners] OK: 0 nuevas, 738 ya vistas, 0 descartadas
+    [DIAG]   -> de esos, con tipo de propiedad reconocido: 132
+    [DIAG]   -> de esos, con comuna reconocida: 132 (= 132 avisos aprovechables)
+  [PRECIO_MERCADO: PropertyPartners] OK: 0 nuevas, 714 ya vistas, 0 descartadas
 
 Paso 3 de 4: ROL, avalúo SII, mínimos, oportunidad y selección
-  Avisos: 1035 leídos | con ROL: 740 (informado: 343, deducido por dirección: 397)
-  Avisos sin ROL (295) - motivo de por qué no se pudo deducir por dirección:
-    148 | SIN COINCIDENCIA
-     94 | NO SE PUDO LEER LA DIRECCION
+  Avisos: 1186 leídos | con ROL: 845 (informado: 413, deducido por dirección: 432)
+  Avisos sin ROL (341) - motivo de por qué no se pudo deducir por dirección:
+    173 | SIN COINCIDENCIA
+    107 | NO SE PUDO LEER LA DIRECCION
      17 | SIN COINCIDENCIA | COMUNA ASUMIDA DEL TRIBUNAL
-     13 | AMBIGUO (2 candidatos)
-      7 | NO SE PUDO LEER LA DIRECCION | COMUNA ASUMIDA DEL TRIBUNAL
-      5 | AMBIGUO (3 candidatos)
+     15 | AMBIGUO (2 candidatos)
+      9 | NO SE PUDO LEER LA DIRECCION | COMUNA ASUMIDA DEL TRIBUNAL
+      6 | AMBIGUO (3 candidatos)
       5 | SIN COMUNA CANDIDATA (no se pudo intentar)
+      1 | AMBIGUO (8 candidatos)
+      1 | AMBIGUO (edificio: hay varias unidades)
+      1 | AMBIGUO (15 candidatos)
       1 | AMBIGUO (9 candidatos)
       1 | AMBIGUO (7 candidatos)
       1 | AMBIGUO (12 candidatos)
@@ -618,36 +607,42 @@ Paso 3 de 4: ROL, avalúo SII, mínimos, oportunidad y selección
     aviso: 'FRANCISCO DE RIVERO 4550' (comuna SII 13135) | catastro para esa calle: ["SAN FRANCISCO 728 LOCL 728 [nombre no calza: 'SAN FRANCISCO 728 LOCL' vs 'FRANCISCO DE RIVERO']", "SN FRANCISCO 734 [nombre no calza: 'SAN FRANCISCO' vs 'FRANCISCO DE RIVERO']", "SAN FRANCISCO 748 [nombre no calza: 'SAN FRANCISCO' vs 'FRANCISCO DE RIVERO']", "SAN FRANCISCO 758 [nombre no calza: 'SAN FRANCISCO' vs 'FRANCISCO DE RIVERO']", "SN FRANCISCO 764 [nombre no calza: 'SAN FRANCISCO' vs 'FRANCISCO DE RIVERO']", "SN FRANCISCO 774 [nombre no calza: 'SAN FRANCISCO' vs 'FRANCISCO DE RIVERO']", "SN FRANCISCO 780 [nombre no calza: 'SAN FRANCISCO' vs 'FRANCISCO DE RIVERO']", "SAN FRANCISCO 790 [nombre no calza: 'SAN FRANCISCO' vs 'FRANCISCO DE RIVERO']"]
     aviso: 'EL PERAL 668' (comuna SII 14202) | catastro para esa calle: ["EL PERAL ST 54 [nombre no calza: 'EL PERAL ST' vs 'EL PERAL']", 'EL PERAL 454 [número 668 fuera del rango 454-454]', "EL PERAL ST 79 [nombre no calza: 'EL PERAL ST' vs 'EL PERAL']", "EL PERAL ST 114 VALLE GRANDE [nombre no calza: 'EL PERAL ST' vs 'EL PERAL']", 'PERALILLO SITIO D [no se pudo leer el número de esta dirección del catastro]', "PERALILLO PC 1 [nombre no calza: 'PERALILLO PC' vs 'EL PERAL']", "PARCELA 2 EL PERALILLO [nombre no calza: '' vs 'EL PERAL']", "PC 3 PP PERALILLO [nombre no calza: 'PC' vs 'EL PERAL']"]
     aviso: 'EL PERAL 668' (comuna SII 14201) | catastro para esa calle: ["LOS PERALES 64 [nombre no calza: 'LOS PERALE' vs 'EL PERAL']", "LOS PERALES 058 [nombre no calza: 'LOS PERALE' vs 'EL PERAL']", "LOS PERALES 10 [nombre no calza: 'LOS PERALE' vs 'EL PERAL']", "LOS PERALES 11 [nombre no calza: 'LOS PERALE' vs 'EL PERAL']", "LOS PERALES 057 [nombre no calza: 'LOS PERALE' vs 'EL PERAL']", "LOS PERALES DE CHACABUCO LT 1 [nombre no calza: 'LOS PERALE DE CHACABUCO LT' vs 'EL PERAL']", "LOS PERALES DE CHACABUCO LT 2 [nombre no calza: 'LOS PERALE DE CHACABUCO LT' vs 'EL PERAL']", "LOS PERALES DE CHACABUCO LT 3 [nombre no calza: 'LOS PERALE DE CHACABUCO LT' vs 'EL PERAL']"]
-    aviso: 'INGLATERRA 1144' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'INGLATERRA 1144' (comuna SII 13134) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'INGLATERRA 1144' (comuna SII 13135) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'INGLATERRA 1144' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'INGLATERRA 1144' (comuna SII 13134) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'INGLATERRA 1144' (comuna SII 13135) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'PEDRO PRADO 555' (comuna SII 01201) | catastro para esa calle: ['PEDRO PRADO 339 [número 555 fuera del rango 339-339]', 'PEDRO PRADO 359 [número 555 fuera del rango 359-359]', 'PEDRO PRADO 349 [número 555 fuera del rango 349-349]', "AV P PEDRO 475 [nombre no calza: 'P PEDRO' vs 'PEDRO PRADO']", 'AV PEDRO PRADO 475 LTH [número 555 fuera del rango 475-475]', 'AV PEDRO PRADO 450 DP 101 [número 555 fuera del rango 450-450]', 'AV PEDRO PRADO 450 DP 102 [número 555 fuera del rango 450-450]', 'AV PEDRO PRADO 450 DP 103 [número 555 fuera del rango 450-450]']
-    aviso: 'INGLATERRA 1144' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'INGLATERRA 1144' (comuna SII 13134) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'INGLATERRA 1144' (comuna SII 13135) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'JUAREZ 621' (comuna SII 13159) | catastro para esa calle: ["JUAREZ 616 EX RECOLETA 500 508 [nombre no calza: 'JUAREZ 616 EX RECOLETA' vs 'JUAREZ']", "JUAREZ LARGA 760 [nombre no calza: 'JUAREZ LARGA' vs 'JUAREZ']", 'JUAREZ 776 778 [número 621 fuera del rango 776-778]', 'JUAREZ 802 [número 621 fuera del rango 802-802]', 'JUAREZ 812 [número 621 fuera del rango 812-812]', 'JUAREZ 814 CAS A [número 621 fuera del rango 814-814]', 'JUAREZ 814 CS B [número 621 fuera del rango 814-814]', 'JUAREZ 814 CS C [número 621 fuera del rango 814-814]']
-    aviso: 'JUAREZ 621' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'JUAREZ 621' (comuna SII 13134) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'JUAREZ 621' (comuna SII 13135) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'CHICUREO 14000' (comuna SII 14201) | catastro para esa calle: ['FDO CHICUREO HJ I Y II [no se pudo leer el número de esta dirección del catastro]', "C DEL ALBA CHICUREO PC 45 [nombre no calza: 'C DEL ALBA CHICUREO PC' vs 'CHICUREO']", "SANTA SARA DE CHICUREO HIJ 2 [nombre no calza: 'SANTA SARA DE CHICUREO HIJ' vs 'CHICUREO']", "HIJ 3 STA SARA DE CHICUREO [nombre no calza: 'HIJ' vs 'CHICUREO']", "CHICUREO PC 20 21 52 A 56 [nombre no calza: 'CHICUREO PC 20 21 52 A' vs 'CHICUREO']", "LT 5 FDO CHICUREO RETAZO HJ 1 Y 2 X [nombre no calza: 'LT 5 FDO CHICUREO RETAZO HJ 1 Y' vs 'CHICUREO']", "SANTA LUISA CHICUREO LT 33 [nombre no calza: 'SANTA LUISA CHICUREO LT' vs 'CHICUREO']", "BRISAS DE CHICUREO NORTE LT 3 -C [nombre no calza: 'BRISA DE CHICUREO NORTE LT' vs 'CHICUREO']"]
-    aviso: 'CHICUREO 14000' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'CHICUREO 14000' (comuna SII 13134) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'CHICUREO 14000' (comuna SII 13135) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'CORONEL SOUPER 4058' (comuna SII 14157) | catastro para esa calle: ["CORONEL GODOY 0 157 LC 1 [nombre no calza: 'CORONEL GODOY' vs 'CORONEL SOUPER']", "CORONEL GODOY 0 157 LC 2 [nombre no calza: 'CORONEL GODOY' vs 'CORONEL SOUPER']", "CORONEL GODOY 0 157 LC 3 [nombre no calza: 'CORONEL GODOY' vs 'CORONEL SOUPER']", "CORONEL GODOY 0 157 LC 4 [nombre no calza: 'CORONEL GODOY' vs 'CORONEL SOUPER']", "CORONEL GODOY 0 157 LC 5 [nombre no calza: 'CORONEL GODOY' vs 'CORONEL SOUPER']", "CORONEL GODOY 0 157 LC 6 [nombre no calza: 'CORONEL GODOY' vs 'CORONEL SOUPER']", "CORONEL GODOY 0 157 DP 201 [nombre no calza: 'CORONEL GODOY' vs 'CORONEL SOUPER']", "CORONEL GODOY 0 157 DP 202 [nombre no calza: 'CORONEL GODOY' vs 'CORONEL SOUPER']"]
-    aviso: 'CORONEL SOUPER 4058' (comuna SII 13101) | catastro para esa calle: ["CORONEL BUERAS 124 [nombre no calza: 'CORONEL BUERA' vs 'CORONEL SOUPER']", "CORONEL BUERAS 170 BX 1 [nombre no calza: 'CORONEL BUERA' vs 'CORONEL SOUPER']", "CORONEL BUERAS 164 BX 12 [nombre no calza: 'CORONEL BUERA' vs 'CORONEL SOUPER']", "CORONEL BUERAS 172 DP 1 [nombre no calza: 'CORONEL BUERA' vs 'CORONEL SOUPER']", "CORONEL BUERAS 172 CDP 3 C [nombre no calza: 'CORONEL BUERA 172 CDP' vs 'CORONEL SOUPER']", "CORONEL S BUERAS 176 [nombre no calza: 'CORONEL S BUERA' vs 'CORONEL SOUPER']", "CORONEL BUERAS 112 A BODEGA [nombre no calza: 'CORONEL BUERA' vs 'CORONEL SOUPER']", "CORONEL BUERAS 112 A BD 23 [nombre no calza: 'CORONEL BUERA' vs 'CORONEL SOUPER']"]
-    aviso: 'CORONEL SOUPER 4058' (comuna SII 13134) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'CORONEL SOUPER 4058' (comuna SII 13135) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'TIERRA LINDA 487' (comuna SII 14201) | catastro para esa calle: ['TIERRA NUESTRA SAN VICENTE DE LO ARCAYA [no se pudo leer el número de esta dirección del catastro]', "PC 31 B TIERRA NUESTRA [nombre no calza: 'PC' vs 'TIERRA LINDA']", "TIERRA NUESTRA PC. 29 [nombre no calza: 'TIERRA NUESTRA PC' vs 'TIERRA LINDA']", "TIERRA NUESTRA ST 18 [nombre no calza: 'TIERRA NUESTRA ST' vs 'TIERRA LINDA']", "TIERRA NUESTRA ST 13 [nombre no calza: 'TIERRA NUESTRA ST' vs 'TIERRA LINDA']", "TIERRA NUESTRA PC 18 RESTO [nombre no calza: 'TIERRA NUESTRA PC' vs 'TIERRA LINDA']", "TIERRA NUESTRA PC 16 S 2 [nombre no calza: 'TIERRA NUESTRA PC 16 S' vs 'TIERRA LINDA']", "TIERRA NUESTRA PC 10 ST 1 [nombre no calza: 'TIERRA NUESTRA PC' vs 'TIERRA LINDA']"]
-    aviso: 'TIERRA LINDA 487' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'TIERRA LINDA 487' (comuna SII 13134) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'TIERRA LINDA 487' (comuna SII 13135) | catastro para esa calle: (la calle no aparece del todo)
-    aviso: 'CALETERA AMERICO VESPUCIO 1700' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'CUARTO CENTENARIO 1650' (comuna SII 15108) | catastro para esa calle: ["IV CENTENARIO 6130 LC 2 [nombre no calza: 'IV CENTENARIO' vs 'CUARTO CENTENARIO']", "IV CENTENARIO 6144 LC 4 [nombre no calza: 'IV CENTENARIO' vs 'CUARTO CENTENARIO']", "IV CENTENARIO 6152 DP 201 [nombre no calza: 'IV CENTENARIO' vs 'CUARTO CENTENARIO']", "IV CENTENARIO 6152 DP 202 [nombre no calza: 'IV CENTENARIO' vs 'CUARTO CENTENARIO']", "IV CENTENARIO 6152 DP 203 [nombre no calza: 'IV CENTENARIO' vs 'CUARTO CENTENARIO']", "IV CENTENARIO 6152 DP 204 [nombre no calza: 'IV CENTENARIO' vs 'CUARTO CENTENARIO']", "IV CENTENARIO 6152 DP 205 [nombre no calza: 'IV CENTENARIO' vs 'CUARTO CENTENARIO']", "IV CENTENARIO 6152 DP 206 [nombre no calza: 'IV CENTENARIO' vs 'CUARTO CENTENARIO']"]
+    aviso: 'CUARTO CENTENARIO 1650' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'CUARTO CENTENARIO 1650' (comuna SII 13134) | catastro para esa calle: ['CENTENARIO 2649 [número 1650 fuera del rango 2649-2649]', 'CENTENARIO 2575 [número 1650 fuera del rango 2575-2575]', 'CENTENARIO 2681 [número 1650 fuera del rango 2681-2681]', 'CENTENARIO 2717 [número 1650 fuera del rango 2717-2717]', 'CENTENARIO 2729 [número 1650 fuera del rango 2729-2729]', 'CENTENARIO 2739 [número 1650 fuera del rango 2739-2739]', 'CENTENARIO 2747 [número 1650 fuera del rango 2747-2747]', 'CENTENARIO 2755 [número 1650 fuera del rango 2755-2755]']
+    aviso: 'CUARTO CENTENARIO 1650' (comuna SII 13135) | catastro para esa calle: ['CENTENARIO 1329 DP 101 [número 1650 fuera del rango 1329-1329]', 'CENTENARIO 1329 DP 102 [número 1650 fuera del rango 1329-1329]', 'CENTENARIO 1329 DP 103 [número 1650 fuera del rango 1329-1329]', 'CENTENARIO 1329 DP 104 [número 1650 fuera del rango 1329-1329]', 'CENTENARIO 1329 DP 105 [número 1650 fuera del rango 1329-1329]', 'CENTENARIO 1329 DP 106 [número 1650 fuera del rango 1329-1329]', 'CENTENARIO 1329 DP 107 [número 1650 fuera del rango 1329-1329]', 'CENTENARIO 1329 DP 108 [número 1650 fuera del rango 1329-1329]']
+    aviso: 'CALLE LOS ACANTO 1457' (comuna SII 15160) | catastro para esa calle: ["LOS ACANTOS 1202 DP 201 [nombre no calza: 'LOS ACANTO' vs 'CALLE LOS ACANTO']", "LOS ACANTOS 1202 DP 202 [nombre no calza: 'LOS ACANTO' vs 'CALLE LOS ACANTO']", "LOS ACANTOS 1202 DP 301 [nombre no calza: 'LOS ACANTO' vs 'CALLE LOS ACANTO']", "LOS ACANTOS 1202 DP 302 [nombre no calza: 'LOS ACANTO' vs 'CALLE LOS ACANTO']", "LOS ACANTOS 1202 DP 401 [nombre no calza: 'LOS ACANTO' vs 'CALLE LOS ACANTO']", "LOS ACANTOS 1202 DP 402 [nombre no calza: 'LOS ACANTO' vs 'CALLE LOS ACANTO']", "LOS ACANTOS 1202 DP 501 [nombre no calza: 'LOS ACANTO' vs 'CALLE LOS ACANTO']", "LOS ACANTOS 1202 DP 502 [nombre no calza: 'LOS ACANTO' vs 'CALLE LOS ACANTO']"]
+    aviso: 'CALLE LOS ACANTO 1457' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'CALLE LOS ACANTO 1457' (comuna SII 13134) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'CALLE LOS ACANTO 1457' (comuna SII 13135) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'ESCANDINAVIA 110' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'ESCANDINAVIA 110' (comuna SII 04101) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'ESCANDINAVIA 110' (comuna SII 13134) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'ESCANDINAVIA 110' (comuna SII 13135) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'CARAMPANGUE 5912' (comuna SII 14502) | catastro para esa calle: ['PARCELA STA CECILIA CARAMPANGUE [no se pudo leer el número de esta dirección del catastro]', 'CARAMPANGUE 1270 LT. C 1 [número 5912 fuera del rango 1270-1270]', "CARAMPANGUE INT 5912 PALMERA DE LONQUEN [nombre no calza: 'CARAMPANGUE INT' vs 'CARAMPANGUE']", "CARAMPANGUE CAM INTERIOR PC 87 [nombre no calza: 'CARAMPANGUE CAM INTERIOR PC' vs 'CARAMPANGUE']", 'CAMINO CARAMPANGUE 1200 [número 5912 fuera del rango 1200-1200]', 'CARAMPANGUE 1270 ST 6 INT AGUAS CLARAS [número 5912 fuera del rango 1270-1270]', "CAMINO CARAMPANGUE 1270 PC. 46 [nombre no calza: 'CARAMPANGUE 1270 PC' vs 'CARAMPANGUE']", "CARAMPANGUE 1242 PC 19 EL CASTILLO [nombre no calza: 'CARAMPANGUE 1242 PC' vs 'CARAMPANGUE']"]
+    aviso: 'CARAMPANGUE 5912' (comuna SII 14501) | catastro para esa calle: ['CAMINO CARAMPANGUE 0715 [número 5912 fuera del rango 715-715]', 'EX COOP EL LABRADOR(CAMINO CARAMPANGUE) [no se pudo leer el número de esta dirección del catastro]', "PC STA. ELENA DE CARAMPANGUE LT 1 [nombre no calza: 'PC SANTA ELENA DE CARAMPANGUE LT' vs 'CARAMPANGUE']", "STA ELENA CARAMPANGUE LT. 2 [nombre no calza: 'SANTA ELENA CARAMPANGUE LT' vs 'CARAMPANGUE']", "PC. SANTA ELENA DE CARAMPANGUE LT 3 [nombre no calza: 'PC SANTA ELENA DE CARAMPANGUE LT' vs 'CARAMPANGUE']", "PC. SANTA ELENA DE CARAMPANGUE LT 5 [nombre no calza: 'PC SANTA ELENA DE CARAMPANGUE LT' vs 'CARAMPANGUE']", "PC STA ELENA CARAMPANGUE LT 6 [nombre no calza: 'PC SANTA ELENA CARAMPANGUE LT' vs 'CARAMPANGUE']", "STA.ELENA DE CARAMPANGUE LT. 7 [nombre no calza: 'SANTA ELENA DE CARAMPANGUE LT' vs 'CARAMPANGUE']"]
+    aviso: 'CARAMPANGUE 5912' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'CARAMPANGUE 5912' (comuna SII 13134) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'CARAMPANGUE 5912' (comuna SII 13135) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'BRISA DE FLORENCIA 1125' (comuna SII 08101) | catastro para esa calle: ['PASAJE FLORENCIA 729 [número 1125 fuera del rango 729-729]', 'PASAJE FLORENCIA 723 [número 1125 fuera del rango 723-723]', 'PASAJE FLORENCIA 719 [número 1125 fuera del rango 719-719]', 'PASAJE FLORENCIA 715 [número 1125 fuera del rango 715-715]', 'PASAJE FLORENCIA 732 [número 1125 fuera del rango 732-732]', 'PASAJE FLORENCIA 728 [número 1125 fuera del rango 728-728]', 'PASAJE FLORENCIA 722 [número 1125 fuera del rango 722-722]', 'PASAJE FLORENCIA 718 [número 1125 fuera del rango 718-718]']
+    aviso: 'ONGOLMO 531' (comuna SII 08201) | catastro para esa calle: ['ONGOLMO 23 [número 531 fuera del rango 23-23]', 'ONGOLMO 35 [número 531 fuera del rango 35-35]', 'ONGOLMO 31 DP 201 BX 1 BD 12 [número 531 fuera del rango 31-31]', 'ONGOLMO 31 DP 202 BX 5 BD 5 [número 531 fuera del rango 31-31]', 'ONGOLMO 31 DPTO 301 BD 11 [número 531 fuera del rango 31-31]', 'ONGOLMO 31 DPTO 302 BX 6 BD 6 [número 531 fuera del rango 31-31]', 'ONGOLMO 31 DP 401 BX 3 BD 2 [número 531 fuera del rango 31-31]', 'ONGOLMO 31 DP 402 BX 2 BD 7 [número 531 fuera del rango 31-31]']
+    aviso: 'EL SAUCE 200' (comuna SII 04103) | catastro para esa calle: ["PC 132 LT 4 ET E SAUCE RINCONADA [nombre no calza: 'PC' vs 'EL SAUCE']", "EL SAUCE PC 84 PL 4304 ST 2 [nombre no calza: 'EL SAUCE PC 84 PL' vs 'EL SAUCE']", "EL SAUCE PL 4298 ST 1 [nombre no calza: 'EL SAUCE PL' vs 'EL SAUCE']", "EL SAUCE PL 4298 ST 3 LT 12 [nombre no calza: 'EL SAUCE PL' vs 'EL SAUCE']", "EL SAUCE PL 4296 ST 3 PC 119 [nombre no calza: 'EL SAUCE PL' vs 'EL SAUCE']", "EL SAUCE PL 4296 ST 5 [nombre no calza: 'EL SAUCE PL' vs 'EL SAUCE']", "EL SAUCE PL 4296 [nombre no calza: 'EL SAUCE PL' vs 'EL SAUCE']", "EL SAUCE PC 84 LT 10 ST 3 PL- 4295 [nombre no calza: 'EL SAUCE PC' vs 'EL SAUCE']"]
+    aviso: 'EL SAUCE 200' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'EL SAUCE 200' (comuna SII 13134) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'EL SAUCE 200' (comuna SII 13135) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'LOS RAULIE 0' (comuna SII 09201) | catastro para esa calle: ['LOS RAULIES 0911 [número 0 fuera del rango 911-911]', 'LOS RAULIES 0921 [número 0 fuera del rango 921-921]', 'LOS RAULIES 0931 [número 0 fuera del rango 931-931]', 'LOS RAULIES 0941 [número 0 fuera del rango 941-941]', 'LOS RAULIES 0951 [número 0 fuera del rango 951-951]', 'LOS RAULIES 0961 [número 0 fuera del rango 961-961]', 'LOS RAULIES 0971 [número 0 fuera del rango 971-971]', 'LOS RAULIES 0981 [número 0 fuera del rango 981-981]']
+    aviso: 'LOS RAULIE 0' (comuna SII 13101) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'LOS RAULIE 0' (comuna SII 13134) | catastro para esa calle: (la calle no aparece del todo)
+    aviso: 'LOS RAULIE 0' (comuna SII 13135) | catastro para esa calle: (la calle no aparece del todo)
   Muestra de "AMBIGUO" (la calle SÍ está en el catastro, pero hay más de un predio que calza - para ver si el depto/unidad estaba en el aviso y no se leyó):
     aviso: "LA TIRANA 4450 (unidad leída: ('503', '', 'DEPTO'))" (comuna SII 01201) [AMBIGUO (2 candidatos)] | candidatos en catastro: ['AV LA TIRANA 4450 DP 503 (avalúo 63209476)', 'AV. LA TIRANA 4450 DP 503 (avalúo 63983264)']
     aviso: "GENERAL JOSE ARTIGA 3121 (unidad leída: ('8', '', 'DEPTO'))" (comuna SII 15105) [AMBIGUO (2 candidatos)] | candidatos en catastro: ['AV G J ARTIGAS 3121 BD 8 (avalúo 1195062)', 'AV G J ARTIGAS 3121 BX 8 (avalúo 7350661)']
+    aviso: 'ISABEL RIQUELME 131 (sin unidad leída)' (comuna SII 01101) [AMBIGUO (3 candidatos)] | candidatos en catastro: ['ISABEL RIQUELME 131 MZ I LT I- 13 A (avalúo 76903440)', 'ISABEL RIQUELME 131 MZ I LT I- 13 E (avalúo 58701482)', 'ISABEL RIQUELME 131 MZ I LT I- 13 D (avalúo 105647868)']
+    aviso: 'ESTADO 235 (sin unidad leída)' (comuna SII 13101) [AMBIGUO (8 candidatos)] | candidatos en catastro: ['ESTADO 42 301 (avalúo 154284018)', 'ESTADO 215 1104 (avalúo 17647747)', 'ESTADO 235 L 891 (avalúo 150655028)', 'ESTADO 235 L 892 (avalúo 333482490)', 'ESTADO 235 L 894 (avalúo 82321944)', 'ESTADO 235 L 896 (avalúo 61161819)']
+    aviso: 'COSTA DE MONTEMAR NRO 710 (sin unidad leída)' (comuna SII 05309) [AMBIGUO (edificio: hay varias unidades)] | candidatos en catastro: ['AV COSTA DE MONTEMAR 710 DP 11 (avalúo 88700802)', 'AV COSTA DE MONTEMAR 710 DP 12 (avalúo 120646581)', 'AV COSTA DE MONTEMAR 710 DP 13 (avalúo 78412986)', 'AV COSTA DE MONTEMAR 710 DP 14 (avalúo 100877464)', 'AV COSTA DE MONTEMAR 710 DP 15 (avalúo 136797199)', 'AV COSTA DE MONTEMAR 710 DP 21 (avalúo 90548735)']
+    aviso: 'APOLO 5745 (sin unidad leída)' (comuna SII 14127) [AMBIGUO (2 candidatos)] | candidatos en catastro: ['APOLO 5745 (avalúo 34037215)', 'PASAJE APOLO 5745 (avalúo 37352206)']
+    aviso: "TITAN 4880 (unidad leída: ('1908', '', 'DEPTO'))" (comuna SII 14157) [AMBIGUO (2 candidatos)] | candidatos en catastro: ['TITAN 4880 DP 1908 (avalúo 57546943)', 'TITAN 4880 DP 1908 (avalúo 59112965)']
+    aviso: "ESMERALDA 1525 (unidad leída: ('23', '', 'DEPTO'))" (comuna SII 05404) [AMBIGUO (15 candidatos)] | candidatos en catastro: ['ESMERALDA 1525 DP 23 TORRE D (avalúo 125811898)', 'ESMERALDA 1525 DP 23 TORRE E (avalúo 125811898)', 'ESMERALDA 1525 DP 23 (avalúo 74657394)', 'ESMERALDA 1525 DP 23 (avalúo 74657394)', 'ESMERALDA 1525 DP 23 (avalúo 74657394)', 'AV ESMERALDA 1525 23 (avalúo 62243687)']
     aviso: "INGLATERRA 1144 (unidad leída: ('2713', '', 'DEPTO'))" (comuna SII 13167) [AMBIGUO (2 candidatos)] | candidatos en catastro: ['INGLATERRA 1144 DP 2713 (avalúo 37947466)', 'INGLATERRA 1144 DP 2713 (avalúo 37529863)']
     aviso: "INGLATERRA 1144 (unidad leída: ('212', '', 'DEPTO'))" (comuna SII 13167) [AMBIGUO (3 candidatos)] | candidatos en catastro: ['INGLATERRA 1144 DP 212 (avalúo 44457601)', 'INGLATERRA 1144 DP 212 (avalúo 38205710)', 'INGLATERRA 1144 DP 212 (avalúo 38417737)']
     aviso: "INGLATERRA 1144 (unidad leída: ('2008', '', 'DEPTO'))" (comuna SII 13167) [AMBIGUO (3 candidatos)] | candidatos en catastro: ['INGLATERRA 1144 DP 2008 (avalúo 46701957)', 'INGLATERRA 1144 DP 2008 (avalúo 51077165)', 'INGLATERRA 1144 DP 2008 (avalúo 51337666)']
@@ -679,6 +674,21 @@ Paso 3 de 4: ROL, avalúo SII, mínimos, oportunidad y selección
     "se rematará 18 de noviembre de 2026 a las 13:15 horas, mediante videoconferencia, departamento 'D', Block Nº 1253, ubicado en pasaje 18 Norte 'C', sector 'A' de la Población 'Las Américas III Etapa' de Talca, Región del "
     'mata: Derechos equivalentes al 4,5% del Lote 1A-1, según plano Nº 2221 del año 2015, inscrito a fojas cinco mil novecientos siete (5.907) número tres mil doscientos trece (3213) del Registro de propiedad del año 2014 del'
     "ascienden al 5% (cinco por ciento) del inmueble denominado Sitio Nº 826 del Conjunto Habitacional 'Casas de Chena', Comuna San Bernardo, inscrito a fojas 1477 Vuelta, número 2667 del Registro de Propiedad del año 1994 de"
+    'Rol C-4161-2025, se fijó audiencia para el día 18 de diciembre de 2026, a las 12:00 horas, para rematar el inmueble consistente en Lote Nº 19 de una superficie de cinco mil metros cuadrados, que es resultante de la subdi'
+    'Rematará el día 18 de diciembre de 2026 mediante videoconferencia por la plataforma Zoom; a las 9:30 horas, consistente en el lote 4, resultante de la subdivisión del inmueble rural, denominado “Santa Beatriz” quinta cru'
+    'de Chile/Saavedra” se ordenó remate del inmueble de propiedad del ejecutado JUAN JOSE SAAVEDRA VIELMA, ubicado en SAN MIGUEL, VALLE DE AZAPA, con una superficie total de trescientos sesenta y dos coma treinta metros cuad'
+    'cia de Valdivia, Región de Los Ríos, el inmueble que corresponde al Resto del Lote C, resultante de la subdivisión del Lote C que forma parte de un retazo de sitio ubicado en la Población de Paillaco, comuna del mismo no'
+    'Ante Primer Juzgado Civil Rancagua, en Lastarria Nº 410 Piso 5º, Rancagua, día 18 de diciembre de 2026 a las 11:00 horas, se rematará bien raíz, en su parte no transferida, cuya inscripción original y matriz rola a nombr'
+    'inmueble correspondiente sitio ocho manzana E, resultante subdivisión Fundo La Noria, Balneario Pichidangui, comuna Los Vilos, Región Coquimbo. Inmueble inscrito fojas 902 Nº 1136 registro propiedad año 2015, Conservador'
+    'SE REMATA: 4,5% DERECHOS SOBRE EL LOTE 1A-1, RESTO FUNDO LAS ROSAS, ALTO MANQUEHUE Nº 550, QUILPUÉ. INSCRITO A FOJAS CINCO MIL NOVECIENTOS SIETE (5.907) NÚMERO TRES MIL DOSCIENTOS TRECE (3213) DEL REGISTRO DE PROPIEDAD D'
+    'SE REMATA INMUEBLE INSCRITO A FOJAS 2544, Nº 1280, DEL AÑO 2021, DEL REGISTRO DE PROPIEDAD DEL CONSERVADOR DE BIENES RAÍCES DE COYHAIQUE. COYHAIQUE. POR ESCRITURA PÚBLICA, REPERTORIO Nº 4.979-2021, OTORGADA EN LA CUADRAG'
+    'Unidad económica que incluye propiedad donde se emplaza strip center, con 14.500 m2 construido aprox., 4 subterráneos, 2 pisos comerciales (7 salas de cine, 18 locales más terrazas), azotea, bodegas, 3 módulos de venta y'
+    'SE REMATA: DERECHOS SOBRE BIEN RAÍZ CORRESPONDIENTE A LA PARCELA Nº 1 Y SITIO Nº 8 DEL PROYECTO DE PARCELACIÓN SAN CARLOS, CATEMU. INSCRITO A FOJAS 901, Nº 664, AÑO 2017, LLAY LLAY Y CATEMU, ROL DE AVALÚO 52-47, CATEMU. '
+    'Ante el Primer Juzgado de Letras de Punta Arenas el día 28 de diciembre de 2026, a las 12:00 horas, en modalidad mixta, presencial y en línea, se rematará inmueble ubicado en esta ciudad, en el Sector Lynch, Kilómetro se'
+    'Parcela número tres, manzana Q, del plano de subdivisión del predio denominado Lote C, del Resto del Fundo, Comuna de Colina, Región Metropolitana, inscrito a nombre de Matías Eduardo Jara De Barbieri, a fojas 44892 núme'
+    'encial en dependencias del Tribunal, el Lote Dos de la subdivisión del Lote C guión Uno, resultante de la subdivisión del predio denominado Resto Lote C, ubicado en la comuna de Mostazal, de una superficie de 5012 metros'
+    'SEGUNDO JUZGADO CIVIL RANCAGUA, Lastarria 410, 6º piso, Rancagua, rol C-1273-2025 “BANCO DEL ESTADO DE CHILE con PALMA PASTENES”, día 23 diciembre 2026, 10:00 horas, rematará, por videoconferencia plataforma Zoom, siguie'
+    'EN CAUSA Rol Nº C-1301-2021, juicio Procedimiento Sumario-Cumplimiento de sentencia, caratulado “FISCO DE CHILE CON VEJAR”, seguida ante el 2º JUZGADO CIVIL VALPARAISO, ubicado en calle Prat 779, 5º piso, Valparaíso, se '
     'ematará 24 noviembre 2026, 15:10 horas, parcela número tres- cientos dieciocho guión A, resultante de la subdivisión del Lote Uno Fundo Los Maquis, que formaba parte del predio agrícola denominado “Sector Los Maquis de l'
     'se subastará la propiedad consistente en Lote Nº 21, de la subdivisión de la Parcela Nº 15 del Proyecto de Parcelación Por La Razón o La Fuerza de la comuna y departamento de San Fernando, Región del Libertador General B'
     'En causa “BANCO DE CREDITO E INVERSIONES con RODRIGO WLADIMIR PASTEN MOROSO”, ROL C-1241-2023, se rematará el 27 de noviembre de 2026, a las 10:00 horas, en Secretaría del Tercer Juzgado de La Serena, como unidad, el inm'
@@ -696,105 +706,105 @@ Paso 3 de 4: ROL, avalúo SII, mínimos, oportunidad y selección
     'com, se rematará presencialmente el 24 de noviembre de 2026, a las 16:30 horas, en Miraflores Nº 249, oficina 51A, Santiago, el inmueble ubicado en Pasaje Rocas de Tabulanque sin número, Manzana B, Sitio 1, El Quisco, ro'
     'encia pero separadamente los siguientes inmuebles: 1).- Predio denominado LOTE UNO C- DOS, de los que se subdividió el Lote Uno C que fue parte de la subdivisión de la Parcela Dos del Proyecto de Parcelación El Laurel, d'
     'presencialmente en recinto del tribunal rematará inmueble de demandado HUGO ALFREDO BOZA VALDENEGRO: Sitio 14, Loteo El Polo I, etapa Río Bueno, comuna de Machalí. Dominio inscrito a Fs. 1043 Nº1329, Registro de Propieda'
-    '/AGRICOLA Y TRANSPORTES LAS ACACIAS LIMITADA”, el día 7 de diciembre 2026, a las 11:00 horas, de forma presencial en dependencias de este Tribunal, ubicado en calle Luis Amesti 1550, Villa Centinela Norte de San Fernando'
-    'se remata por videoconferencia, plataforma Zoom, el Lote L-sesenta y siete, proveniente de la subdivisión del Lote A Uno, resultante de la división del Lote A del predio agrícola que corresponde al Sector B o Los Rulos d'
-    'Talca, la totalidad de acciones y derechos que le corresponden a doña Elizabeth del Carmen Caro Valenzuela, en Lote Nº 3, resultante de la división del Sitio Número Catorce, de la Cooperativa Mixta Montealegre Limitada, '
-    '17º Juzgado Civil de Santiago rematará con fecha 17 de diciembre 2026, 10:30 horas, los derechos de aprovechamiento de agua referentes a 25,18 acciones de agua del Embalse de Cogotí, de propiedad de la parte demandada In'
-    'Rematará el 2 de diciembre de 2026 a las 13:00 horas, en segundo llamado, la propiedad denominada Lote número dos, resultante de la subdivisión del predio denominado Lote uno A, ubicado al poniente de la carretera paname'
-    'Juzgado de Letras y Garantía de La Unión, en causa rol V-67-2026, se rematará el 27 de noviembre de 2026 a las 10:00 horas en dependencias del tribunal ubicado en calle Phillippi 720, La Unión, acciones y derechos que re'
-    'e de acceso: C-366-2024, se rematará el inmueble consistente en sitio y casa correspondiente al lote número uno, de una extensión de 625 metros cuadrados, ubicado en la ciudad de Lautaro, según plano de subdivisión archi'
-    '”, 24/11/2026 12:00 horas, se rematarán parcelas N°363 y N°364, de la subdivisión de parte del resto de un predio denominado "La Ensenada" ubicado en la Comuna de Puerto Varas, Provincia de Llanquihue, Región de Los Lago'
-    'QUÉ SE REMATA: El Inmueble ubicado en San Fernando, que corresponde a Lote Nº 21, de la subdivisión de la Parcela Nº 15 del Proyecto de Parcelación Por La Razón o La Fuerza de la comuna de San Fernando de una superficie '
-    'rencia, a través de la plataforma zoom, lote nº 14 de la subdivisión del inmueble denominado lote b, de la división del lote Puntilla Calera la ce uno, de aproximadamente 7,5 hectáreas, resultante de la subdivisión de un'
-    'Las propiedades a subastar corresponden a: UNO) La Parcela Diecinueve, del Loteo Los Pinos ubicado de la Comuna de Puerto Varas, Provincia de Llanquihue, Región de Los Lagos, parcela que tiene una superficie de aproximad'
-    'us/j/9154506 9304?pwd=MGpQNENaSVk4QXZoaStXcUZEOXdEUT09 ID de reunión: 915 4506 9304 Código de acceso: 619644, se subastará un inmueble de propiedad de doña MARLENE MERCEDES TAPIA QUINTANA, ubicado en la comuna de Puerto '
-    'us/j/93129898381 inmueble consistente en la Hijuela número uno del plano de subdivisión que se encuentra protocolizado bajo el número diez al final del protocolo correspondiente al cuarto bimestre, con una superficie apr'
-    'A/RICHASSE” Rol C-1459-2024, se rematará en forma presencial en las dependencias del tribunal, el día 09 de diciembre de 2026, a las 09:00 horas, el inmueble consistente en la Lote número Cinco, del Loteo San Damián, de '
-    'NOVIEMBRE DE 2026 A LAS 12:30 HORAS, EL INMUEBLE UBICADO EN COMUNIDAD AGRÍCOLA AGUA FRÍA ALTA, COMUNA DE CANELA, PROVINCIA DE CHOAPA, REGIÓN DE COQUIMBO. DESLINDES: NORTE, TERRENOS DE LA COMUNIDAD AGRÍCOLA AGUA FRÍA ALTA'
-  [IA-DIRECCION] resumen real de esta corrida: rescatadas con dirección (llamada nueva): 0 | consultadas, sin dirección de verdad (llamada nueva): 0 | fallidas (error técnico, se reintenta la próxima vez): 0 | ya en caché con dirección: 11 | ya en caché sin dirección: 88 | sin cliente disponible: 0
+  [IA-DIRECCION] resumen real de esta corrida: rescatadas con dirección (llamada nueva): 2 | consultadas, sin dirección de verdad (llamada nueva): 12 | fallidas (error técnico, se reintenta la próxima vez): 0 | ya en caché con dirección: 11 | ya en caché sin dirección: 88 | sin cliente disponible: 0
   [MACAL] fichas con más de un rol de avalúo: 0 verificadas por dirección, 2 sin poder confirmar cuál corresponde (quedan marcadas para revisar a mano).
   ROL deducido por dirección: 0 únicos | 0 ambiguos (no se asignan) | 0 sin coincidencia/lectura
-  Filas recibidas: 1,656 | propiedades únicas (misma propiedad y fecha): 1,651
-  [HISTORICO] 1,457 propiedades ya vistas antes sin cambios se excluyen de este informe (quedan 194 nuevas o con cambios).
+  Filas recibidas: 1,819 | propiedades únicas (misma propiedad y fecha): 1,815
+  [HISTORICO] 1,412 propiedades ya vistas antes sin cambios se excluyen de este informe (quedan 403 nuevas o con cambios).
 /home/runner/work/remates-chile-dashboard/remates-chile-dashboard/remates_v2.py:4512: Pandas4Warning: 'ndarray' is not supported as a fill value for float64 dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
   valor_mercado_final = df["valor_mercado_pesos"].fillna(df["valor_mercado_estimado_m2_pesos"])
-    Cruce SII - OK: 191
-    Cruce SII - SIN ROL (no informado ni deducible): 3
+    Cruce SII - OK: 347
+    Cruce SII - SIN ROL (no informado ni deducible): 51
+    Cruce SII - ROL NO ENCONTRADO EN CATASTRO: 5
 
   [PODER_JUDICIAL] consultando el estado de la causa de cada propiedad del TOP...
-  [PODER_JUDICIAL] 15 causas del TOP con link + instrucción para buscar a mano (ya no se intenta entrar de forma automática - el sitio bloquea las consultas que vienen desde la nube).
+  [PODER_JUDICIAL] 41 causas del TOP con link + instrucción para buscar a mano (ya no se intenta entrar de forma automática - el sitio bloquea las consultas que vienen desde la nube).
 
 Paso 4 de 4: guardando archivos
-  [PDF-MAPA] sin mapa para 'PJ.SAN RIGOBERTO 252' (MAIPU): Nominatim no encontró resultados (consulta usada: 'PJ.SAN RIGOBERTO 252, MAIPU, Chile')
-  [PDF-MAPA] sin mapa para 'FLEMING 7665 TOR 3 DP 36' (LAS CONDES): Nominatim no encontró resultados (consulta usada: 'FLEMING 7665 TOR 3, LAS CONDES, Chile')
-  [PDF-MAPA] sin mapa para 'PJE ARTURO GORDON V 0766 DP 27' (PUENTE ALTO): Nominatim no encontró resultados (consulta usada: 'PJE ARTURO GORDON V 0766, PUENTE ALTO, Chile')
-  [PDF-MAPA] sin mapa para 'QUILE' (SAN PABLO): Nominatim no encontró resultados (consulta usada: 'QUILE, SAN PABLO, Chile')
-  [PDF-MAPA] sin mapa para 'EL PARRON MZ F LT 24' (COLINA): Nominatim no encontró resultados (consulta usada: 'EL PARRON MZ F LT 24, COLINA, Chile')
-  [PDF-MAPA] sin mapa para 'PJ APOLO XII 1351 DP 13' (MAIPU): Nominatim no encontró resultados (consulta usada: 'PJ APOLO XII 1351, MAIPU, Chile')
-  [PDF-MAPA] sin mapa para 'PJE 18 NORTE A 869' (TALCA): Nominatim no encontró resultados (consulta usada: 'PJE 18 NORTE, TALCA, Chile')
-  [PDF-MAPA] sin mapa para 'PJE LOS RAULIES 858' (PUCON): Nominatim no encontró resultados (consulta usada: 'PJE LOS RAULIES 858, PUCON, Chile')
-  [PDF-MAPA] sin mapa para 'JUAN JULIAN ACOSTA 960' (ANTOFAGASTA): Nominatim no encontró resultados (consulta usada: 'JUAN JULIAN ACOSTA 960, ANTOFAGASTA, Chile')
-  [PDF-MAPA] sin mapa para 'NUEVO TREINTAYCINCO 1562' (COQUIMBO): Nominatim no encontró resultados (consulta usada: 'NUEVO TREINTAYCINCO 1562, COQUIMBO, Chile')
-  [PDF-MAPA] sin mapa para 'CAMPUS DEL MAR LT 137 4' (QUINTERO): Nominatim no encontró resultados (consulta usada: 'CAMPUS DEL MAR LT 137 4, QUINTERO, Chile')
-  [PDF-MAPA] sin mapa para 'ESTACION SAUZAL BL-C 01621 DP 303' (RANCAGUA): Nominatim no encontró resultados (consulta usada: 'ESTACION SAUZAL BL-C 01621, RANCAGUA, Chile')
-  [PDF-MAPA] sin mapa para 'PJ 5 SUR 245' (COLINA): Nominatim no encontró resultados (consulta usada: 'PJ 5 SUR 245, COLINA, Chile')
-  [PDF-MAPA] sin mapa para 'PJE ISLA QUEULIN 2167' (SAN BERNARDO): Nominatim no encontró resultados (consulta usada: 'PJE ISLA QUEULIN 2167, SAN BERNARDO, Chile')
-  [PDF-MAPA] sin mapa para 'PJ EL ESTERO 01381 BL 36 DP 307' (RANCAGUA): Nominatim no encontró resultados (consulta usada: 'PJ EL ESTERO 01381, RANCAGUA, Chile')
-  [PDF-MAPA] sin mapa para 'PJ LOS PONCHOS 245' (COLINA): Nominatim no encontró resultados (consulta usada: 'PJ LOS PONCHOS 245, COLINA, Chile')
-  [PDF-MAPA] sin mapa para 'PJ CHADI 2455 B DP 21' (PUENTE ALTO): Nominatim no encontró resultados (consulta usada: 'PJ CHADI 2455, PUENTE ALTO, Chile')
-  [PDF-MAPA] sin mapa para 'PJE RINIHUE 8763' (CERRO NAVIA): Nominatim no encontró resultados (consulta usada: 'PJE RINIHUE 8763, CERRO NAVIA, Chile')
-  [PDF-MAPA] sin mapa para 'PTO OSCURO LT B' (PUERTO VARAS): Nominatim no encontró resultados (consulta usada: 'PTO OSCURO LT B, PUERTO VARAS, Chile')
-  [PDF-MAPA] sin mapa para 'PJE. 12 NORTE 3146' (TALCA): Nominatim no encontró resultados (consulta usada: 'PJE. 12 NORTE 3146, TALCA, Chile')
-  [PDF-MAPA] sin mapa para 'PRESIDENTE A. PINTO 1270 DP 911' (INDEPENDENCIA): Nominatim no encontró resultados (consulta usada: 'PRESIDENTE A. PINTO 1270, INDEPENDENCIA, Chile')
-  [PDF-MAPA] sin mapa para 'LAS PALOMAS 158' (PANGUIPULLI): Nominatim no encontró resultados (consulta usada: 'LAS PALOMAS 158, PANGUIPULLI, Chile')
-  [PDF-MAPA] sin mapa para 'PJE LA ESPERANZA 9644' (ANTOFAGASTA): Nominatim no encontró resultados (consulta usada: 'PJE LA ESPERANZA 9644, ANTOFAGASTA, Chile')
-  [PDF-MAPA] sin mapa para 'AV J J PRIETO VIAL 9718 B- 405' (EL BOSQUE): Nominatim no encontró resultados (consulta usada: 'AV J J PRIETO VIAL 9718, EL BOSQUE, Chile')
-  [PDF-MAPA] sin mapa para 'PSJE CERRO HURON 1860' (PUERTO MONTT): Nominatim no encontró resultados (consulta usada: 'PSJE CERRO HURON 1860, PUERTO MONTT, Chile')
-  [PDF-MAPA] sin mapa para 'PASAJE COLORADO 5558' (SAN MIGUEL): Nominatim no encontró resultados (consulta usada: 'PASAJE COLORADO 5558, SAN MIGUEL, Chile')
-  [PDF-MAPA] sin mapa para 'J DE MATURANA 1428' (SAN FERNANDO): Nominatim no encontró resultados (consulta usada: 'J DE MATURANA 1428, SAN FERNANDO, Chile')
-  [PDF-MAPA] sin mapa para 'PC 87 RTO LT 1 HJ 2' (CURICO): Nominatim no encontró resultados (consulta usada: 'PC 87 RTO, CURICO, Chile')
-  [PDF-MAPA] sin mapa para 'CALLE DOS 452 BL B DP 304' (COLINA): Nominatim no encontró resultados (consulta usada: 'CALLE DOS 452, COLINA, Chile')
-  [PDF-MAPA] sin mapa para 'PJ QUITO 1115' (LOS VILOS): Nominatim no encontró resultados (consulta usada: 'PJ QUITO 1115, LOS VILOS, Chile')
-  [PDF-MAPA] sin mapa para 'M RODRIGUEZ 47' (TALAGANTE): Nominatim no encontró resultados (consulta usada: 'M RODRIGUEZ 47, TALAGANTE, Chile')
-  [PDF-MAPA] sin mapa para 'CARRETERA 68 KM 70 S/N PC 3 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'CARRETERA 68, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'TAPIHUE HJ 1 LOTE 2' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'TAPIHUE HJ 1, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FUNDO LLAMPAQUILLO LT QO-RES 2,3 Y 4' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FUNDO LLAMPAQUILLO LT QO-RES 2,3, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'AV DE LAS LOMAS 55 LT 2 D' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'AV DE LAS LOMAS 55, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'STA AUGUSTA 49 UNID 5' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'STA AUGUSTA 49 UNID 5, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'STA AUGUSTA 46 UNID 2' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'STA AUGUSTA 46 UNID 2, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'STA AUGUSTA 45 UNID 1' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'STA AUGUSTA 45 UNID 1, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'CHACRA STA HELENA LT A- 1 -A- 4' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'CHACRA STA HELENA LT A- 1, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HJ 2 -D- 1 LOTE LM LOTE 79' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HJ 2, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'SUB LOS HINOJO' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'SUB LOS HINOJO, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO LA MINA HIJ 7 A- 7 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO LA MINA HIJ 7, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LO OVALLE ABAJO S-N PC 2 A- 2' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LO OVALLE ABAJO S-N PC 2, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HAC LO OROZCO LT 25 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HAC LO OROZCO LT 25, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'MACROLOTES 43 - 44 LT 43 -A' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MACROLOTES 43 - 44, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'RVA CARPINTERO SC C 22' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'RVA CARPINTERO SC C 22, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'EX FDO PASO TAPIHUE' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'EX FDO PASO TAPIHUE, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO SANTA FILOMENA LT 313 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO SANTA FILOMENA LT 313, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HACIENDA LO OROZCO LT 104' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HACIENDA LO OROZCO LT 104, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO SANTA FILOMENA LT 3156 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO SANTA FILOMENA LT 3156, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'FDO SANTA FILOMENA 314 -B PC 314 B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'FDO SANTA FILOMENA 314, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LLAIMPAQUILLO LT QO 172' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LLAIMPAQUILLO LT QO 172, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HDA MAITENES LT 308 -B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HDA MAITENES LT 308, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HDA MAITENES PC 144 A' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HDA MAITENES PC 144, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'LOMAS LOS COLIGUES PC 3' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LOMAS LOS COLIGUES PC 3, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'MACROLOTES 36 Y 38 QUINTAY' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MACROLOTES 36, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'MACROLOTES 43 - 44 LT 43 -C' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MACROLOTES 43 - 44, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'HIJ CASABLANCA PC 1' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'HIJ CASABLANCA PC 1, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'MACROLOTES 43 - 44 LT 43 -B' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'MACROLOTES 43 - 44, CASABLANCA, Chile')
-  [PDF-MAPA] sin mapa para 'EL MIRADOR BCE 5' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'EL MIRADOR BCE 5, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'MOISES MUSIATTE ALLEL 1126' (COLINA): Nominatim no encontró resultados (consulta usada: 'MOISES MUSIATTE ALLEL 1126, COLINA, Chile')
+  [PDF-MAPA] sin mapa para 'L DE CORTE 5814' (QUINTA NORMAL): Nominatim no encontró resultados (consulta usada: 'L DE CORTE 5814, QUINTA NORMAL, Chile')
+  [PDF-MAPA] sin mapa para 'CALLE LAUQUEN 341 EDIF-B' (LOS ANGELES): Nominatim no encontró resultados (consulta usada: 'CALLE LAUQUEN 341 EDIF-B, LOS ANGELES, Chile')
+  [PDF-MAPA] sin mapa para 'VIRGILIO ARIAS 65 DP 409' (VALPARAISO): Nominatim no encontró resultados (consulta usada: 'VIRGILIO ARIAS 65, VALPARAISO, Chile')
+  [PDF-MAPA] sin mapa para 'PJE PALMERA ARECA 680' (COPIAPO): Nominatim no encontró resultados (consulta usada: 'PJE PALMERA ARECA 680, COPIAPO, Chile')
+  [PDF-MAPA] sin mapa para 'JUAN PABLO PRIMERO 927' (LA SERENA): Nominatim no encontró resultados (consulta usada: 'JUAN PABLO PRIMERO 927, LA SERENA, Chile')
+  [PDF-MAPA] sin mapa para 'FDO LA LAGUNA PC 1295' (VALPARAISO): Nominatim no encontró resultados (consulta usada: 'FDO LA LAGUNA PC 1295, VALPARAISO, Chile')
+  [PDF-MAPA] sin mapa para 'PARTE QUINTA J LOTE A' (AYSEN): Nominatim no encontró resultados (consulta usada: 'PARTE QUINTA J LOTE A, AYSEN, Chile')
+  [PDF-MAPA] sin mapa para 'Calle Aerodromo 1601 TORRE DDP 105' (SAN FELIPE): Nominatim no encontró resultados (consulta usada: 'Calle Aerodromo 1601, SAN FELIPE, Chile')
+  [PDF-MAPA] sin mapa para 'PJE CALBUCO 892' (CAUQUENES): Nominatim no encontró resultados (consulta usada: 'PJE CALBUCO 892, CAUQUENES, Chile')
+  [PDF-MAPA] sin mapa para 'B. DE JURAS REALES 4178' (CONCHALI): Nominatim no encontró resultados (consulta usada: 'B. DE JURAS REALES 4178, CONCHALI, Chile')
+  [PDF-MAPA] sin mapa para 'LA ESMERALDA 14 B- 15 B LT E 10' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'LA ESMERALDA 14, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'NUEVA UNO 4000 BKZDP 101' (SAN PEDRO DE LA PAZ): Nominatim no encontró resultados (consulta usada: 'NUEVA UNO 4000 BKZDP 101, SAN PEDRO DE LA PAZ, Chile')
+  [PDF-MAPA] sin mapa para 'TRANQUILLA ST 56 PL' (SALAMANCA): Nominatim no encontró resultados (consulta usada: 'TRANQUILLA ST 56 PL, SALAMANCA, Chile')
+  [PDF-MAPA] sin mapa para 'PSJE LEON AGUIRRE R 1120' (SAN ANTONIO): Nominatim no encontró resultados (consulta usada: 'PSJE LEON AGUIRRE R 1120, SAN ANTONIO, Chile')
+  [PDF-MAPA] sin mapa para 'STA INES LAS QUILAS' (SAN IGNACIO): Nominatim no encontró resultados (consulta usada: 'STA INES LAS QUILAS, SAN IGNACIO, Chile')
+  [PDF-MAPA] sin mapa para 'FUNDO QUILANLT-A 20 LAGO TEPUHEICO' (CHONCHI): Nominatim no encontró resultados (consulta usada: 'FUNDO QUILANLT-A 20 LAGO TEPUHEICO, CHONCHI, Chile')
+  [PDF-MAPA] sin mapa para 'WILLIAMSON 392 BLK A DP 301' (VILLA ALEMANA): Nominatim no encontró resultados (consulta usada: 'WILLIAMSON 392 BLK, VILLA ALEMANA, Chile')
+  [PDF-MAPA] sin mapa para 'AV P NERUDA 0366 EX 0312 LT A' (MELIPILLA): Nominatim no encontró resultados (consulta usada: 'AV P NERUDA 0366, MELIPILLA, Chile')
+  [PDF-MAPA] sin mapa para 'J M INFANTE 140' (LOS ANGELES): Nominatim no encontró resultados (consulta usada: 'J M INFANTE 140, LOS ANGELES, Chile')
+  [PDF-MAPA] sin mapa para 'PC 9 COLONIA AGRICOLA SAN ISIDRO' (QUILLOTA): Nominatim no encontró resultados (consulta usada: 'PC 9 COLONIA AGRICOLA SAN ISIDRO, QUILLOTA, Chile')
+  [PDF-MAPA] sin mapa para 'ALCALDE P ALARCON 875 DP 1203' (SAN MIGUEL): Nominatim no encontró resultados (consulta usada: 'ALCALDE P ALARCON 875, SAN MIGUEL, Chile')
+  [PDF-MAPA] sin mapa para 'AEROD RODELILLO 3520 EDIF A DP 42' (PUERTO MONTT): Nominatim no encontró resultados (consulta usada: 'AEROD RODELILLO 3520, PUERTO MONTT, Chile')
+  [PDF-MAPA] sin mapa para 'CALLE DEL ARQUITECTO 0213' (PUENTE ALTO): Nominatim no encontró resultados (consulta usada: 'CALLE DEL ARQUITECTO 0213, PUENTE ALTO, Chile')
+  [PDF-MAPA] sin mapa para 'EMBJ. CARLOS VASALLO 0641 CS 8' (BUIN): Nominatim no encontró resultados (consulta usada: 'EMBJ. CARLOS VASALLO 0641, BUIN, Chile')
+  [PDF-MAPA] sin mapa para 'PJ MAGDALENA PETIT 15252' (SAN BERNARDO): Nominatim no encontró resultados (consulta usada: 'PJ MAGDALENA PETIT 15252, SAN BERNARDO, Chile')
+  [PDF-MAPA] sin mapa para 'CALLE LO BASCUNAN 214' (QUILICURA): Nominatim no encontró resultados (consulta usada: 'CALLE LO BASCUNAN 214, QUILICURA, Chile')
+  [PDF-MAPA] sin mapa para 'MIRADOR V HORNOPIREN 1750' (PUERTO MONTT): Nominatim no encontró resultados (consulta usada: 'MIRADOR V HORNOPIREN 1750, PUERTO MONTT, Chile')
+  [PDF-MAPA] sin mapa para 'SAN DIEGO 1473 DP 503' (SANTIAGO SUR): Nominatim no encontró resultados (consulta usada: 'SAN DIEGO 1473, SANTIAGO SUR, Chile')
+  [PDF-MAPA] sin mapa para 'PJ CAMINO A LA PLAYA 2040 DP 111' (IQUIQUE): Nominatim no encontró resultados (consulta usada: 'PJ CAMINO A LA PLAYA 2040, IQUIQUE, Chile')
+  [PDF-MAPA] sin mapa para 'OSCAR QUIROZ M ED 8 1879 814' (LA SERENA): Nominatim no encontró resultados (consulta usada: 'OSCAR QUIROZ M ED 8 1879 814, LA SERENA, Chile')
+  [PDF-MAPA] sin mapa para 'CAM. LA DIVISA S/N LT 6' (PUCHUNCAVI): Nominatim no encontró resultados (consulta usada: 'CAM. LA DIVISA S/N LT 6, PUCHUNCAVI, Chile')
+  [PDF-MAPA] sin mapa para 'CAM INTERIOR 6553 MZC ST 22' (HUECHURABA): Nominatim no encontró resultados (consulta usada: 'CAM INTERIOR 6553 MZC, HUECHURABA, Chile')
+  [PDF-MAPA] sin mapa para 'CAM INTERIOR 6527 MZC ST 23' (HUECHURABA): Nominatim no encontró resultados (consulta usada: 'CAM INTERIOR 6527 MZC, HUECHURABA, Chile')
+  [PDF-MAPA] sin mapa para 'PJE RIO PAINE 1122 MZGLT 15' (CORONEL): Nominatim no encontró resultados (consulta usada: 'PJE RIO PAINE 1122 MZGLT 15, CORONEL, Chile')
+  [PDF-MAPA] sin mapa para 'CALLE SIN NOMBRE 1115' (SANTA JUANA): Nominatim no encontró resultados (consulta usada: 'CALLE SIN NOMBRE 1115, SANTA JUANA, Chile')
+  [PDF-MAPA] sin mapa para 'A LOPEZ DE B 321 CS 9' (RECOLETA): Nominatim no encontró resultados (consulta usada: 'A LOPEZ DE B 321, RECOLETA, Chile')
+  [PDF-MAPA] sin mapa para 'DR G MANN 2447' (NUNOA): Nominatim no encontró resultados (consulta usada: 'DR G MANN 2447, NUNOA, Chile')
+  [PDF-MAPA] sin mapa para 'Coihuin 3, Hijuela 125, Lote 6, Molulco, Natri' (QUELLON): Nominatim no encontró resultados (consulta usada: 'Coihuin 3, QUELLON, Chile')
+  [PDF-MAPA] sin mapa para 'EL PARRON MZ F LT 26' (COLINA): Nominatim no encontró resultados (consulta usada: 'EL PARRON MZ F LT 26, COLINA, Chile')
+  [PDF-MAPA] sin mapa para 'CALETA PTA DE CHOROS 3811' (COQUIMBO): Nominatim no encontró resultados (consulta usada: 'CALETA PTA DE CHOROS 3811, COQUIMBO, Chile')
+  [PDF-MAPA] sin mapa para 'HIJ CARMEN DE CHACABF- 106' (COLINA): Nominatim no encontró resultados (consulta usada: 'HIJ CARMEN DE CHACABF- 106, COLINA, Chile')
+  [PDF-MAPA] sin mapa para 'EL PARRON MZ F LT 25' (COLINA): Nominatim no encontró resultados (consulta usada: 'EL PARRON MZ F LT 25, COLINA, Chile')
+  [PDF-MAPA] sin mapa para 'LT A HJ F KM 16 NORTE' (PUNTA ARENAS): Nominatim no encontró resultados (consulta usada: 'LT A HJ F KM 16 NORTE, PUNTA ARENAS, Chile')
+  [PDF-MAPA] sin mapa para 'LLANADA GRANDE HJ 4 B' (COCHAMO): Nominatim no encontró resultados (consulta usada: 'LLANADA GRANDE HJ 4, COCHAMO, Chile')
+  [PDF-MAPA] sin mapa para 'OF SAN GREGORIO 70 23 D' (ANTOFAGASTA): Nominatim no encontró resultados (consulta usada: 'OF SAN GREGORIO 70 23, ANTOFAGASTA, Chile')
+  [PDF-MAPA] sin mapa para 'PJE. TAPIHUE 2768' (CAUQUENES): Nominatim no encontró resultados (consulta usada: 'PJE. TAPIHUE 2768, CAUQUENES, Chile')
+  [PDF-MAPA] sin mapa para 'PJE PADRE CRISTIAN 25' (BUIN): Nominatim no encontró resultados (consulta usada: 'PJE PADRE CRISTIAN 25, BUIN, Chile')
+  [PDF-MAPA] sin mapa para 'AV V MACKENNA 1796 DP 808' (NUNOA): Nominatim no encontró resultados (consulta usada: 'AV V MACKENNA 1796, NUNOA, Chile')
+  [PDF-MAPA] sin mapa para 'PJE. EL ESTRIBO 212' (MAIPU): Nominatim no encontró resultados (consulta usada: 'PJE. EL ESTRIBO 212, MAIPU, Chile')
+  [PDF-MAPA] sin mapa para 'CURAMAVIDA LT G 38' (LOS ANGELES): Nominatim no encontró resultados (consulta usada: 'CURAMAVIDA LT G 38, LOS ANGELES, Chile')
+  [PDF-MAPA] sin mapa para 'PJ CORAL DEL MONTE 36175' (MAIPU): Nominatim no encontró resultados (consulta usada: 'PJ CORAL DEL MONTE 36175, MAIPU, Chile')
+  [PDF-MAPA] sin mapa para 'EL ESFUERZO BAHIA PTO CHACABUCO' (AYSEN): Nominatim no encontró resultados (consulta usada: 'EL ESFUERZO BAHIA PTO CHACABUCO, AYSEN, Chile')
+  [PDF-MAPA] sin mapa para 'ISLOTE SNIPES 1037' (QUILPUE): Nominatim no encontró resultados (consulta usada: 'ISLOTE SNIPES 1037, QUILPUE, Chile')
+  [PDF-MAPA] sin mapa para 'M RODRIGUEZ NTE 881 DP 1703' (SANTIAGO): Nominatim no encontró resultados (consulta usada: 'M RODRIGUEZ NTE 881, SANTIAGO, Chile')
+  [PDF-MAPA] sin mapa para 'PJ SOTAQUI 9213' (LA GRANJA): Nominatim no encontró resultados (consulta usada: 'PJ SOTAQUI 9213, LA GRANJA, Chile')
+  [PDF-MAPA] sin mapa para 'PASAJE LOS PINOS 3530' (CORONEL): Nominatim no encontró resultados (consulta usada: 'PASAJE LOS PINOS 3530, CORONEL, Chile')
+  [PDF-MAPA] sin mapa para 'PJE DEL PARQUE NORTE 3460' (LA FLORIDA): Nominatim no encontró resultados (consulta usada: 'PJE DEL PARQUE NORTE 3460, LA FLORIDA, Chile')
+  [PDF-MAPA] sin mapa para 'LT A DEL LT 6 FDO MIRASOL' (MOLINA): Nominatim no encontró resultados (consulta usada: 'LT A DEL LT 6 FDO MIRASOL, MOLINA, Chile')
+  [PDF-MAPA] sin mapa para 'GRAL PRIETO 1050 DP 207' (INDEPENDENCIA): Nominatim no encontró resultados (consulta usada: 'GRAL PRIETO 1050, INDEPENDENCIA, Chile')
+  [PDF-MAPA] sin mapa para 'PC6 MAZA DE ORO' (CASABLANCA): Nominatim no encontró resultados (consulta usada: 'PC6 MAZA DE ORO, CASABLANCA, Chile')
+  [PDF-MAPA] sin mapa para 'DIEGO PORTALES PJ 3 1905' (CONCEPCION): Nominatim no encontró resultados (consulta usada: 'DIEGO PORTALES PJ 3 1905, CONCEPCION, Chile')
+  [PDF-MAPA] sin mapa para 'LT 24 PL 44 1992 CABO NEGRO' (PUNTA ARENAS): Nominatim no encontró resultados (consulta usada: 'LT 24 PL 44 1992 CABO NEGRO, PUNTA ARENAS, Chile')
+  [PDF-MAPA] sin mapa para 'QDA DE CARRIZALILLO 549' (VALLENAR): Nominatim no encontró resultados (consulta usada: 'QDA DE CARRIZALILLO 549, VALLENAR, Chile')
+  [PDF-MAPA] sin mapa para 'AV COSTANERA DEL ESTS/N LT 6 A' (PUNTA ARENAS): Nominatim no encontró resultados (consulta usada: 'AV COSTANERA DEL ESTS/N LT 6, PUNTA ARENAS, Chile')
+  [PDF-MAPA] sin mapa para 'B HORTICOLA LT A EX PC 1 1 2' (PUNTA ARENAS): Nominatim no encontró resultados (consulta usada: 'B HORTICOLA LT A EX PC 1 1 2, PUNTA ARENAS, Chile')
+  [PDF-MAPA] sin mapa para 'AV BULNES RESTO HJ 17 KM 3 N' (PUNTA ARENAS): Nominatim no encontró resultados (consulta usada: 'AV BULNES RESTO HJ 17, PUNTA ARENAS, Chile')
+  [PDF-MAPA] sin mapa para 'B HORTICOLA PC C 1 B' (PUNTA ARENAS): Nominatim no encontró resultados (consulta usada: 'B HORTICOLA PC C 1, PUNTA ARENAS, Chile')
+  [PDF-MAPA] sin mapa para 'AV LOS FLAMENCOS LT E 2 - 1' (PUNTA ARENAS): Nominatim no encontró resultados (consulta usada: 'AV LOS FLAMENCOS LT E 2 - 1, PUNTA ARENAS, Chile')
+  [PDF-MAPA] sin mapa para 'AV LOS FLAMENCOS PC C 1 A LT 1' (PUNTA ARENAS): Nominatim no encontró resultados (consulta usada: 'AV LOS FLAMENCOS PC C 1, PUNTA ARENAS, Chile')
+  [PDF-MAPA] sin mapa para 'ENRIQUE ABELLO CHACRA 7 B EX HIJUELA 10' (PUNTA ARENAS): Nominatim no encontró resultados (consulta usada: 'ENRIQUE ABELLO CHACRA 7, PUNTA ARENAS, Chile')
+  [PDF-MAPA] sin mapa para 'LT 5 SECTOR CHORRILLO LINCH' (PUNTA ARENAS): Nominatim no encontró resultados (consulta usada: 'LT 5 SECTOR CHORRILLO LINCH, PUNTA ARENAS, Chile')
 
-LISTO. En el consolidado final (máx. 50): 50 propiedades | elegibles fiscal: 131 | elegibles mercado: 29 de 194 analizadas
+LISTO. En el consolidado final (máx. 50): 50 propiedades | elegibles fiscal: 147 | elegibles mercado: 5 de 403 analizadas
   AVISO: OPORTUNIDAD VS. MERCADO - Provincia de Concepción: solo 0 de 2 cupos
+  AVISO: OPORTUNIDAD VS. MERCADO - Región Metropolitana: solo 1 de 2 cupos
   AVISO: OPORTUNIDAD VS. MERCADO - Región de Valparaíso: solo 0 de 2 cupos
-  AVISO: OPORTUNIDAD VS. AVALUO FISCAL - Provincia de Concepción: solo 0 de 2 cupos
-  Fuente TGR: OK (463 registros, 21:28)
-  Fuente MACAL: OK (158 fichas leídas, 0 con error, 21:30)
-  Fuente AVISOS: OK (1035 avisos de 6 archivo(s): INFORME_02-11-2026_AL_03-11-2026.docx, INFORME_06-11-2026_AL_08-11-2026.docx, INFORME_09-11-2026_AL_10-11-2026.docx, INFORME_16-11-2026_AL_17-11-2026.docx, INFORME_23-11-2026_AL_24-11-2026.docx, RESUMEN_26-10-2026_AL_30-10-2026.docx)
-  Fuente PRECIO_MERCADO:ChilePropiedades: OK (6 nuevas, 1806 ya vistas, 0 descartadas)
-  Fuente PRECIO_MERCADO:TopPropiedades: OK (0 nuevas, 2 ya vistas, 0 descartadas)
+  AVISO: OPORTUNIDAD VS. MERCADO: solo 5 de 20 elegibles en total
+  AVISO: El Ranking de mercado solo llenó 5 de 20 cupos; los 15 que faltaron se le prestaron al Ranking de avalúo fiscal.
+  Fuente TGR: OK (431 registros, 18:34)
+  Fuente MACAL: OK (202 fichas leídas, 0 con error, 18:37)
+  Fuente AVISOS: OK (1186 avisos de 8 archivo(s): INFORME_02-11-2026_AL_03-11-2026.docx, INFORME_02-12-2026_AL_03-12-2026.docx, INFORME_04-12-2026_AL_06-12-2026.docx, INFORME_06-11-2026_AL_08-11-2026.docx, INFORME_09-11-2026_AL_10-11-2026.docx, INFORME_16-11-2026_AL_17-11-2026.docx, INFORME_23-11-2026_AL_24-11-2026.docx, RESUMEN_26-10-2026_AL_30-10-2026.docx)
+  Fuente PRECIO_MERCADO:ChilePropiedades: OK (126 nuevas, 1684 ya vistas, 0 descartadas)
+  Fuente PRECIO_MERCADO:TopPropiedades: OK (0 nuevas, 1 ya vistas, 0 descartadas)
   Fuente PRECIO_MERCADO:Procasa: OK (0 nuevas, 0 ya vistas, 0 descartadas)
   Fuente PRECIO_MERCADO:Doomos: OK (0 nuevas, 0 ya vistas, 0 descartadas)
   Fuente PRECIO_MERCADO:Inmoclick: OK (0 nuevas, 0 ya vistas, 0 descartadas)
@@ -806,9 +816,9 @@ LISTO. En el consolidado final (máx. 50): 50 propiedades | elegibles fiscal: 13
   Fuente PRECIO_MERCADO:Maitencillo: OK (0 nuevas, 8 ya vistas, 0 descartadas)
   Fuente PRECIO_MERCADO:GrupoPremium: OK (0 nuevas, 0 ya vistas, 0 descartadas)
   Fuente PRECIO_MERCADO:COPROCH: OK (0 nuevas, 0 ya vistas, 0 descartadas)
-  Fuente PRECIO_MERCADO:Dosam: OK (0 nuevas, 1 ya vistas, 0 descartadas)
-  Fuente PRECIO_MERCADO:EngelVolkers: OK (0 nuevas, 18 ya vistas, 0 descartadas)
-  Fuente PRECIO_MERCADO:PropertyPartners: OK (0 nuevas, 738 ya vistas, 0 descartadas)
+  Fuente PRECIO_MERCADO:Dosam: OK (0 nuevas, 0 ya vistas, 0 descartadas)
+  Fuente PRECIO_MERCADO:EngelVolkers: OK (9 nuevas, 9 ya vistas, 0 descartadas)
+  Fuente PRECIO_MERCADO:PropertyPartners: OK (0 nuevas, 714 ya vistas, 0 descartadas)
   Fuente PRECIO_MERCADO: OK (511 combinaciones comuna/tipo con datos)
   Fuente PODER_JUDICIAL: OK
   Archivos en: /home/runner/work/remates-chile-dashboard/remates-chile-dashboard/salidas
